@@ -483,7 +483,8 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 ---
 
-## How it works
+<details>
+<summary>⚙️ <strong>How it works</strong></summary>
 
 1. **Find.** One GitHub search, `author:<you> is:issue is:public -user:<you>`, finds every issue you opened
    on a public repository that someone else owns. Your own repositories are never tracked, and neither is
@@ -496,6 +497,8 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
    this repository is the history of your issues.
 
 The workflow runs every 12 hours, and you can start it by hand from the **Actions** tab.
+
+</details>
 
 <details>
 <summary>🛠️ <strong>Run this tracker yourself</strong></summary>
