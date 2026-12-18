@@ -54,6 +54,8 @@ class RenderTest(unittest.TestCase):
         ):
             self.assertIn(heading, block)
         self.assertNotIn("Recent activity", block)
+        self.assertIn("<summary>🧭 <strong>Status legend</strong></summary>", block)
+        self.assertNotIn("## 🧭 Status legend", block)
         self.assertIn("from **maintainer** on 2026-12-08", block)
         self.assertIn("🗄️", block)
         self.assertIn("1,200", block)
