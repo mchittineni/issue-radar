@@ -27,8 +27,7 @@ The workflow then runs every six hours and commits only when one of your issues 
 | `user` | required | The GitHub login whose issues are tracked. |
 | `exclude_owners` | `[]` | Extra users or organisations to leave out, for example your employer. |
 | `stale_days` | `90` | An open issue with no activity for this long is marked 💤 Stale. |
-| `recent_days` | `14` | How far back the Recent activity section looks. |
-| `activity_limit` | `1000` | How many events `data/activity.json` keeps. |
+| `activity_limit` | `1000` | How many change events `data/activity.json` keeps. |
 
 Your own repositories are always excluded, and only public repositories are searched. The scope is
 fixed: Issue Radar is for issues you raised on other people's projects.

@@ -20,7 +20,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 ---
 
 <!-- START_ISSUE_RADAR -->
-**Jump to** · [📊 Glance](#-at-a-glance) · [🔔 Activity](#-recent-activity) · [🙋 Needs your reply](#-needs-your-reply) · [📦 Projects](#-by-project) · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)
+**Jump to** · [📊 Glance](#-at-a-glance) · [🙋 Needs your reply](#-needs-your-reply) · [📦 Projects](#-by-project) · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)
 
 ## 📊 At a glance
 
@@ -29,12 +29,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | **141** | **91** | **50** | **0** | **13** | **46%** | **5 h** | **7 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
-
-## 🔔 Recent activity
-
-<sub>Changes detected in the last 14 days, newest first.</sub>
-
-_Nothing new in the last 14 days. Tracking since 2026-12-18._
 
 ## 🙋 Needs your reply
 
@@ -497,7 +491,8 @@ _Nothing new in the last 14 days. Tracking since 2026-12-18._
 2. **Compare.** Each run is compared with the last snapshot in [`data/issues.json`](data/issues.json).
    New replies, closes, reopens, labels, assignees, linked pull requests and title changes become events
    in [`data/activity.json`](data/activity.json).
-3. **Report.** The block above is rebuilt from the snapshot and the activity log. Files are only rewritten
+3. **Report.** The block above is rebuilt from the snapshot, and each run's changes are listed in its
+   Actions run summary. Files are only rewritten
    when something actually changed, so the history of this repository is the history of your issues.
 
 The workflow runs every six hours, and you can start it by hand from the **Actions** tab.
