@@ -495,7 +495,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
    Actions run summary. Files are only rewritten
    when something actually changed, so the history of this repository is the history of your issues.
 
-The workflow runs every six hours, and you can start it by hand from the **Actions** tab.
+The workflow runs every 12 hours, and you can start it by hand from the **Actions** tab.
 
 ## Run it yourself
 
