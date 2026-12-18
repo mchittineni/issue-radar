@@ -77,6 +77,22 @@ class RenderTest(unittest.TestCase):
     def test_empty_snapshot(self):
         self.assertIn("No issues found", render_report(snapshot([]), [], CONFIG, NOW))
 
+    def test_projects_sorted_by_open_issues(self):
+        issues = [
+            issue(key="old/busy#1", repo="old/busy", updated_at="2026-11-01T00:00:00Z"),
+            issue(key="old/busy#2", repo="old/busy", updated_at="2026-11-01T00:00:00Z"),
+            issue(key="new/one#1", repo="new/one", updated_at="2026-12-09T00:00:00Z"),
+            issue(key="new/one#2", repo="new/one", state="closed", state_reason="completed"),
+            issue(key="new/one#3", repo="new/one", state="closed", state_reason="completed"),
+            issue(key="b/tie#1", repo="b/tie", updated_at="2026-12-08T00:00:00Z"),
+            issue(key="a/tie#1", repo="a/tie", updated_at="2026-12-07T00:00:00Z"),
+        ]
+        block = render_report(snapshot(issues), [], CONFIG, NOW)
+        for section in ("## 📦 By project", "## 📂 Every issue"):
+            part = block.split(section, 1)[1].split("\n## ", 1)[0]
+            order = sorted(("old/busy", "new/one", "b/tie", "a/tie"), key=part.index)
+            self.assertEqual(order, ["old/busy", "new/one", "b/tie", "a/tie"], section)
+
     def test_escape_and_badge(self):
         self.assertEqual(escape("a | b <x>\n c"), "a \\| b &lt;x&gt; c")
         self.assertEqual(escape("abcdef", 4), "abc…")
