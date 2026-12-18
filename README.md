@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--18%2010%3A57%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-91-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -20,8 +20,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 ---
 
 <!-- START_ISSUE_RADAR -->
-![Last change](https://img.shields.io/badge/Last%20change-2026--12--18%2010%3A57%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-91-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)
-
 **Jump to** · [📊 Glance](#-at-a-glance) · [🔔 Activity](#-recent-activity) · [🙋 Needs your reply](#-needs-your-reply) · [📦 Projects](#-by-project) · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)
 
 ## 📊 At a glance
