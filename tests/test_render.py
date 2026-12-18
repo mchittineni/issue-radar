@@ -1,0 +1,100 @@
+import tempfile
+import unittest
+from datetime import UTC, datetime
+from pathlib import Path
+
+from issue_radar.config import Config
+from issue_radar.render import END, START, badge, escape, render_report, replace_block, update_readme
+from tests.fixtures import ME, issue
+
+NOW = datetime(2026, 12, 10, tzinfo=UTC)
+CONFIG = Config(user=ME)
+
+
+def snapshot(issues):
+    return {
+        "user": ME,
+        "query": "author:octo-me is:issue",
+        "tracking_since": "2026-12-01T00:00:00Z",
+        "changed_at": "2026-12-09T08:30:00Z",
+        "repositories": {
+            "acme/widgets": {
+                "url": "https://github.com/acme/widgets",
+                "stars": 1200,
+                "archived": True,
+                "language": "Go",
+            }
+        },
+        "issues": issues,
+    }
+
+
+class RenderTest(unittest.TestCase):
+    def test_sections_and_markers(self):
+        last = {"author": "maintainer", "bot": False, "at": "2026-12-08T00:00:00Z", "url": "https://c"}
+        event = {
+            "at": "2026-12-08T00:00:00Z",
+            "key": "acme/widgets#7",
+            "repo": "acme/widgets",
+            "number": 7,
+            "title": "Docs link is broken",
+            "url": "https://u",
+            "kind": "reply",
+            "emoji": "🗨️",
+            "detail": "1 new comment, latest from maintainer",
+        }
+        block = render_report(snapshot([issue(comments=1, last_comment=last)]), [event], CONFIG, NOW)
+        self.assertTrue(block.startswith(START) and block.endswith(END))
+        for heading in (
+            "At a glance",
+            "Recent activity",
+            "Needs your reply",
+            "By project",
+            "Every issue",
+            "Status legend",
+        ):
+            self.assertIn(heading, block)
+        self.assertIn("1 new comment, latest from maintainer", block)
+        self.assertIn("🗄️", block)
+        self.assertIn("1,200", block)
+        self.assertNotIn("@maintainer", block)
+
+    def test_old_activity_is_hidden(self):
+        event = {
+            "at": "2026-10-01T00:00:00Z",
+            "key": "k",
+            "repo": "r",
+            "number": 1,
+            "title": "t",
+            "url": "u",
+            "kind": "new",
+            "emoji": "🆕",
+            "detail": "Now tracked",
+        }
+        block = render_report(snapshot([issue()]), [event], CONFIG, NOW)
+        self.assertIn("Nothing new in the last 14 days", block)
+
+    def test_empty_snapshot(self):
+        self.assertIn("No issues found", render_report(snapshot([]), [], CONFIG, NOW))
+
+    def test_escape_and_badge(self):
+        self.assertEqual(escape("a | b <x>\n c"), "a \\| b &lt;x&gt; c")
+        self.assertEqual(escape("abcdef", 4), "abc…")
+        self.assertIn("Last%20change-2026--12--09", badge("Last change", "2026-12-09", "blue"))
+
+    def test_replace_block(self):
+        text = f"head\n{START}\nold\n{END}\ntail\n"
+        self.assertEqual(replace_block(text, f"{START}new{END}"), f"head\n{START}new{END}\ntail\n")
+        with self.assertRaises(ValueError):
+            replace_block("no markers", "x")
+
+    def test_update_readme_reports_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "README.md"
+            path.write_text(f"{START}{END}\n", encoding="utf-8")
+            self.assertTrue(update_readme(path, f"{START}x{END}"))
+            self.assertFalse(update_readme(path, f"{START}x{END}"))
+
+
+if __name__ == "__main__":
+    unittest.main()
