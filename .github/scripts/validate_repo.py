@@ -64,7 +64,12 @@ def main() -> int:
         errors.append("data/activity.json must be a list")
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for marker in ("<!-- START_ISSUE_RADAR -->", "<!-- END_ISSUE_RADAR -->"):
+    for marker in (
+        "<!-- START_ISSUE_RADAR -->",
+        "<!-- END_ISSUE_RADAR -->",
+        "<!-- START_ISSUE_RADAR_BADGES -->",
+        "<!-- END_ISSUE_RADAR_BADGES -->",
+    ):
         if readme.count(marker) != 1:
             errors.append(f"README.md must contain {marker} exactly once")
 

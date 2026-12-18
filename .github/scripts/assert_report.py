@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 
 START, END = "<!-- START_ISSUE_RADAR -->", "<!-- END_ISSUE_RADAR -->"
+BADGES_START, BADGES_END = "<!-- START_ISSUE_RADAR_BADGES -->", "<!-- END_ISSUE_RADAR_BADGES -->"
+BADGES = ("Last change", "Issues raised", "Open", "Projects")
 SECTIONS = (
     "At a glance",
     "Recent activity",
@@ -23,6 +25,11 @@ def check(text: str) -> list[str]:
     if text.count(START) != 1 or text.count(END) != 1:
         return [f"expected exactly one {START} and one {END}"]
     block = text.split(START, 1)[1].split(END, 1)[0]
+    if text.count(BADGES_START) != 1 or text.count(BADGES_END) != 1:
+        problems.append(f"expected exactly one {BADGES_START} and one {BADGES_END}")
+    else:
+        header = text.split(BADGES_START, 1)[1].split(BADGES_END, 1)[0]
+        problems += [f"missing badge: {b}" for b in BADGES if f"![{b}]" not in header]
     if "No issues found" in block:
         return problems
     problems += [f"missing section: {s}" for s in SECTIONS if f" {s}\n" not in block]
