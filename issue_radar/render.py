@@ -109,14 +109,22 @@ def _by_repo(issues: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for issue in issues:
         groups[issue["repo"]].append(issue)
-    return dict(sorted(groups.items(), key=lambda kv: max(i["updated_at"] for i in kv[1]), reverse=True))
+    return dict(sort_projects(groups.items()))
+
+
+def sort_projects(groups) -> list[tuple[str, list[dict[str, Any]]]]:
+    """Most open issues first; ties go to most raised, then most recent activity, then name."""
+    ordered = sorted(groups, key=lambda kv: kv[0].lower())
+    ordered.sort(key=lambda kv: max(i["updated_at"] for i in kv[1]), reverse=True)
+    ordered.sort(key=lambda kv: (sum(i["state"] == "open" for i in kv[1]), len(kv[1])), reverse=True)
+    return ordered
 
 
 def _projects(groups: dict, repos: dict, stats: dict) -> list[str]:
     lines = [
         "## 📦 By project",
         "",
-        "<sub>Most recently active first. 🗄️ marks an archived repository.</sub>",
+        "<sub>Most open issues first. 🗄️ marks an archived repository.</sub>",
         "",
         "| Project | ⭐ | Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 💬 Answered | Last activity |",
         "|---|--:|--:|--:|--:|--:|--:|---|",
@@ -137,7 +145,12 @@ def _projects(groups: dict, repos: dict, stats: dict) -> list[str]:
 
 
 def _every_issue(groups: dict, stats: dict) -> list[str]:
-    lines = ["## 📂 Every issue", "", "<sub>Open a project to see each issue you raised there.</sub>", ""]
+    lines = [
+        "## 📂 Every issue",
+        "",
+        "<sub>Most open issues first. Open a project to see each issue you raised there.</sub>",
+        "",
+    ]
     for name, items in groups.items():
         open_count = sum(i["state"] == "open" for i in items)
         ordered = sorted(items, key=lambda i: (i["state"] != "open", -i["number"]))
