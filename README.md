@@ -492,23 +492,37 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
    New replies, closes, reopens, labels, assignees, linked pull requests and title changes become events
    in [`data/activity.json`](data/activity.json).
 3. **Report.** The block above is rebuilt from the snapshot, and each run's changes are listed in its
-   Actions run summary. Files are only rewritten
-   when something actually changed, so the history of this repository is the history of your issues.
+   Actions run summary. Files are only rewritten when something actually changed, so the history of
+   this repository is the history of your issues.
 
 The workflow runs every 12 hours, and you can start it by hand from the **Actions** tab.
 
-## Run it yourself
+<details>
+<summary>🛠️ <strong>Run this tracker yourself</strong></summary>
 
 ```bash
-export GH_TOKEN=$(gh auth token)      # any token that can read public repositories
-python3 -m issue_radar --dry-run      # fetch and print the report, write nothing
-python3 -m issue_radar                # update data/ and README.md
-python3 -m issue_radar --offline      # re-render README.md from the saved snapshot
+export GH_TOKEN=$(gh auth token)   # any token that can read public repositories
+
+# fetch and print the report, writing nothing
+python3 -m issue_radar --dry-run
+
+# refresh data/ and this README
+python3 -m issue_radar
 ```
 
-No third-party packages are needed: the tracker uses only the Python 3.11+ standard library.
-To track your own account, fork the repository and set `user` in [`config/radar.json`](config/radar.json),
-or set the `GH_USERNAME` repository variable. See [INSTALLATION.md](INSTALLATION.md) for every option.
+Handy switches:
+
+- `./scripts/run.sh` — loads `.env`, falls back to `gh auth token`, and passes every option through
+- `python3 -m issue_radar --offline` — re-render this README from `data/issues.json`, no API calls
+- `python3 -m issue_radar --verbose` — log every search page and its rate-limit cost
+- `GH_USERNAME=someone-else python3 -m issue_radar --dry-run` — point the tracker at another account
+
+Tracked account: **mchittineni** · settings live in [`config/radar.json`](config/radar.json) · snapshot in
+[`data/issues.json`](data/issues.json) · change log in [`data/activity.json`](data/activity.json).
+No third-party packages: only the Python 3.11+ standard library. See [INSTALLATION.md](INSTALLATION.md)
+for every option.
+
+</details>
 
 ## License
 
