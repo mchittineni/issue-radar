@@ -43,50 +43,24 @@ def snapshot(issues):
 class RenderTest(unittest.TestCase):
     def test_sections_and_markers(self):
         last = {"author": "maintainer", "bot": False, "at": "2026-12-08T00:00:00Z", "url": "https://c"}
-        event = {
-            "at": "2026-12-08T00:00:00Z",
-            "key": "acme/widgets#7",
-            "repo": "acme/widgets",
-            "number": 7,
-            "title": "Docs link is broken",
-            "url": "https://u",
-            "kind": "reply",
-            "emoji": "🗨️",
-            "detail": "1 new comment, latest from maintainer",
-        }
-        block = render_report(snapshot([issue(comments=1, last_comment=last)]), [event], CONFIG, NOW)
+        block = render_report(snapshot([issue(comments=1, last_comment=last)]), CONFIG, NOW)
         self.assertTrue(block.startswith(START) and block.endswith(END))
         for heading in (
             "At a glance",
-            "Recent activity",
             "Needs your reply",
             "By project",
             "Every issue",
             "Status legend",
         ):
             self.assertIn(heading, block)
-        self.assertIn("1 new comment, latest from maintainer", block)
+        self.assertNotIn("Recent activity", block)
+        self.assertIn("from **maintainer** on 2026-12-08", block)
         self.assertIn("🗄️", block)
         self.assertIn("1,200", block)
         self.assertNotIn("@maintainer", block)
 
-    def test_old_activity_is_hidden(self):
-        event = {
-            "at": "2026-10-01T00:00:00Z",
-            "key": "k",
-            "repo": "r",
-            "number": 1,
-            "title": "t",
-            "url": "u",
-            "kind": "new",
-            "emoji": "🆕",
-            "detail": "Now tracked",
-        }
-        block = render_report(snapshot([issue()]), [event], CONFIG, NOW)
-        self.assertIn("Nothing new in the last 14 days", block)
-
     def test_empty_snapshot(self):
-        self.assertIn("No issues found", render_report(snapshot([]), [], CONFIG, NOW))
+        self.assertIn("No issues found", render_report(snapshot([]), CONFIG, NOW))
 
     def test_projects_sorted_by_open_issues(self):
         issues = [
@@ -98,7 +72,7 @@ class RenderTest(unittest.TestCase):
             issue(key="b/tie#1", repo="b/tie", updated_at="2026-12-08T00:00:00Z"),
             issue(key="a/tie#1", repo="a/tie", updated_at="2026-12-07T00:00:00Z"),
         ]
-        block = render_report(snapshot(issues), [], CONFIG, NOW)
+        block = render_report(snapshot(issues), CONFIG, NOW)
         for section in ("## 📦 By project", "## 📂 Every issue"):
             part = block.split(section, 1)[1].split("\n## ", 1)[0]
             order = sorted(("old/busy", "new/one", "b/tie", "a/tie"), key=part.index)
@@ -121,7 +95,7 @@ class RenderTest(unittest.TestCase):
         self.assertNotIn("\n", badges)
         for label in ("Last%20change", "Issues%20raised-1-", "Open-1-", "Projects-1-"):
             self.assertIn(label, badges)
-        self.assertNotIn("img.shields.io", render_report(snapshot([issue()]), [], CONFIG, NOW))
+        self.assertNotIn("img.shields.io", render_report(snapshot([issue()]), CONFIG, NOW))
 
     def test_update_readme_fills_header_badges(self):
         with tempfile.TemporaryDirectory() as tmp:
