@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--18%2010%3A57%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-91-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--18%2017%3A45%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-90-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -26,7 +26,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | 📝 Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 🗨️ Awaiting you | 💬 Response rate | ⏱️ Median first reply | 🏁 Median time to close | 📦 Projects |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **141** | **91** | **50** | **0** | **13** | **46%** | **5 h** | **7 d** | **29** |
+| **141** | **90** | **51** | **0** | **3** | **48%** | **5 h** | **7 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
 
@@ -34,19 +34,9 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 <sub>Open issues whose latest comment is from someone else.</sub>
 
-- **aws-samples/aws-incident-response-playbooks** [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… · [latest comment](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18#issuecomment-7830505210) from **phillisf** on 2026-12-18
 - **nomadicmehul/CloudCaptain** [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/350#issuecomment-7804053268) from **14aczapla** on 2026-12-17
 - **nomadicmehul/CloudCaptain** [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/351#issuecomment-7783115423) from **GuerinecheMI** on 2026-12-16
 - **nomadicmehul/CloudCaptain** [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/346#issuecomment-7748447546) from **akx-vishnu** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/353#issuecomment-7747910672) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/352#issuecomment-7747908301) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#349](https://github.com/nomadicmehul/CloudCaptain/issues/349) [Outdated]: The GCP exam guide has the wrong price, domains and validity · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/349#issuecomment-7747901603) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#348](https://github.com/nomadicmehul/CloudCaptain/issues/348) [Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/348#issuecomment-7747899267) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#347](https://github.com/nomadicmehul/CloudCaptain/issues/347) [Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/347#issuecomment-7747896888) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#345](https://github.com/nomadicmehul/CloudCaptain/issues/345) [Outdated]: CodeCommit is open to new customers again · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/345#issuecomment-7747891949) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#344](https://github.com/nomadicmehul/CloudCaptain/issues/344) [Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02) · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/344#issuecomment-7747889265) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#343](https://github.com/nomadicmehul/CloudCaptain/issues/343) [Outdated]: The Azure exam guide lists retired exams as current · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/343#issuecomment-7747887044) from **nomadicmehul** on 2026-12-15
-- **nomadicmehul/CloudCaptain** [#342](https://github.com/nomadicmehul/CloudCaptain/issues/342) [Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+ · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/342#issuecomment-7747884544) from **nomadicmehul** on 2026-12-15
 
 ## 📦 By project
 
@@ -54,35 +44,35 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | Project | ⭐ | Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 💬 Answered | Last activity |
 |---|--:|--:|--:|--:|--:|--:|---|
-| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 13 | 4 | 0 | 16/17 | 2026-12-17 |
+| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 13 | 4 | 0 | 17/17 | 2026-12-18 |
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
 | [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,136 | 8 | 8 | 0 | 0 | 1/8 | 2026-12-18 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
 | [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 33 | 5 | 5 | 0 | 0 | 0/5 | 2026-12-18 |
-| [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-16 |
-| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-16 |
+| [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
+| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-18 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,661 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,058 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-16 |
-| [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-17 |
+| [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 96 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops) | 157 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
-| [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 62 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-16 |
+| [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 62 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) | 124 | 2 | 1 | 1 | 0 | 1/2 | 2026-09-09 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,122 | 1 | 1 | 0 | 0 | 0/1 | 2026-12-18 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
 | [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,281 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,513 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-17 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,064 | 2 | 0 | 2 | 0 | 2/2 | 2026-09-10 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,095 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,122 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 547 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,850 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,854 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -93,19 +83,19 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
-| ⏳ No response yet | [#358](https://github.com/nomadicmehul/CloudCaptain/issues/358) [Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks | 1 | 2026-12-16 | 2026-12-16 | — |
-| 🗨️ Awaiting you | [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default | 1 | 2026-12-15 | 2026-12-15 | `curriculum` `good first issue` `outdated` |
-| 🗨️ Awaiting you | [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed | 1 | 2026-12-15 | 2026-12-15 | `curriculum` `outdated` |
+| 🔧 Fix in progress | [#358](https://github.com/nomadicmehul/CloudCaptain/issues/358) [Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks | 1 | 2026-12-16 | 2026-12-18 | — |
+| 🔧 Fix in progress | [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `good first issue` `outdated` |
+| 💬 Waiting on maintainers | [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `outdated` |
 | 🗨️ Awaiting you | [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see | 6 | 2026-12-15 | 2026-12-16 | `accessibility` `bug` `good first issue` |
 | 🗨️ Awaiting you | [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode | 2 | 2026-12-15 | 2026-12-17 | `accessibility` `bug` |
-| 🗨️ Awaiting you | [#349](https://github.com/nomadicmehul/CloudCaptain/issues/349) [Outdated]: The GCP exam guide has the wrong price, domains and validity | 1 | 2026-12-15 | 2026-12-15 | `content` `outdated` |
-| 🗨️ Awaiting you | [#348](https://github.com/nomadicmehul/CloudCaptain/issues/348) [Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA | 1 | 2026-12-15 | 2026-12-15 | `content` `outdated` |
-| 🗨️ Awaiting you | [#347](https://github.com/nomadicmehul/CloudCaptain/issues/347) [Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist | 1 | 2026-12-15 | 2026-12-15 | `content` `good first issue` `outdated` |
+| 🔧 Fix in progress | [#349](https://github.com/nomadicmehul/CloudCaptain/issues/349) [Outdated]: The GCP exam guide has the wrong price, domains and validity | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
+| 🔧 Fix in progress | [#348](https://github.com/nomadicmehul/CloudCaptain/issues/348) [Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
+| 🔧 Fix in progress | [#347](https://github.com/nomadicmehul/CloudCaptain/issues/347) [Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist | 2 | 2026-12-15 | 2026-12-18 | `content` `good first issue` `outdated` |
 | 🗨️ Awaiting you | [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work | 2 | 2026-12-15 | 2026-12-15 | `content` `good first issue` `outdated` |
-| 🗨️ Awaiting you | [#345](https://github.com/nomadicmehul/CloudCaptain/issues/345) [Outdated]: CodeCommit is open to new customers again | 1 | 2026-12-15 | 2026-12-15 | `content` `good first issue` `outdated` |
-| 🗨️ Awaiting you | [#344](https://github.com/nomadicmehul/CloudCaptain/issues/344) [Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02) | 1 | 2026-12-15 | 2026-12-15 | `content` `outdated` |
-| 🗨️ Awaiting you | [#343](https://github.com/nomadicmehul/CloudCaptain/issues/343) [Outdated]: The Azure exam guide lists retired exams as current | 1 | 2026-12-15 | 2026-12-15 | `content` `outdated` |
-| 🗨️ Awaiting you | [#342](https://github.com/nomadicmehul/CloudCaptain/issues/342) [Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+ | 1 | 2026-12-15 | 2026-12-15 | `bug` `curriculum` |
+| 🔧 Fix in progress | [#345](https://github.com/nomadicmehul/CloudCaptain/issues/345) [Outdated]: CodeCommit is open to new customers again | 2 | 2026-12-15 | 2026-12-18 | `content` `good first issue` `outdated` |
+| 🔧 Fix in progress | [#344](https://github.com/nomadicmehul/CloudCaptain/issues/344) [Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02) | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
+| 🔧 Fix in progress | [#343](https://github.com/nomadicmehul/CloudCaptain/issues/343) [Outdated]: The Azure exam guide lists retired exams as current | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
+| 🔧 Fix in progress | [#342](https://github.com/nomadicmehul/CloudCaptain/issues/342) [Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+ | 2 | 2026-12-15 | 2026-12-18 | `bug` `curriculum` |
 | ✅ Resolved | [#59](https://github.com/nomadicmehul/CloudCaptain/issues/59) docs(cloud): Add deprecation notes for AWS CodeCommit and GCP Cloud Source Repositories | 2 | 2026-09-09 | 2026-09-17 | — |
 | ✅ Resolved | [#58](https://github.com/nomadicmehul/CloudCaptain/issues/58) docs: Remove trailing slashes on internal links in devops.md and careerPaths.json to matc… | 1 | 2026-09-09 | 2026-09-17 | — |
 | ✅ Resolved | [#57](https://github.com/nomadicmehul/CloudCaptain/issues/57) docs(sidebars): Fix duplicate nested category label 'CI/CD' &gt; 'CI/CD' in toolsSidebar | 3 | 2026-09-09 | 2026-09-13 | — |
@@ -144,7 +134,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#21](https://github.com/aws-samples/aws-incident-response-playbooks/issues/21) Athena queries that fail or use the wrong columns | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#20](https://github.com/aws-samples/aws-incident-response-playbooks/issues/20) Two AWS CLI commands fail argument parsing | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#19](https://github.com/aws-samples/aws-incident-response-playbooks/issues/19) The Validate Playbooks workflow has failed on every run since June | 0 | 2026-12-18 | 2026-12-18 | — |
-| 🗨️ Awaiting you | [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… | 2 | 2026-12-18 | 2026-12-18 | — |
+| 💬 Waiting on maintainers | [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… | 3 | 2026-12-18 | 2026-12-18 | — |
 
 </details>
 
@@ -214,7 +204,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#18](https://github.com/aws-actions/sustainability-scanner/issues/18) Quality gate inputs: `fail_on_findings: yes` is ignored, and a bad threshold fails only a… | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#17](https://github.com/aws-actions/sustainability-scanner/issues/17) `stack_name` cannot work in the action image: no Node.js or CDK CLI | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#16](https://github.com/aws-actions/sustainability-scanner/issues/16) README examples for custom rules and pull request comments do not work | 0 | 2026-12-16 | 2026-12-16 | — |
-| ✅ Resolved | [#11](https://github.com/aws-actions/sustainability-scanner/issues/11) fix: Prevent output overwrite in directory scans, add step summary and failure thresholds | 0 | 2026-09-09 | 2026-09-16 | — |
+| ✅ Resolved | [#11](https://github.com/aws-actions/sustainability-scanner/issues/11) fix: Prevent output overwrite in directory scans, add step summary and failure thresholds | 1 | 2026-09-09 | 2026-12-18 | — |
 | ✅ Resolved | [#9](https://github.com/aws-actions/sustainability-scanner/issues/9) Update Docker Image | 1 | 2025-05-12 | 2025-06-12 | — |
 | ✅ Resolved | [#3](https://github.com/aws-actions/sustainability-scanner/issues/3) can we store the output of the scanner result? | 2 | 2023-10-18 | 2023-11-27 | — |
 
@@ -229,8 +219,8 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#797](https://github.com/aws-cloudformation/cloudformation-guard/issues/797) [BUG] pre-commit hook never upgrades Guard, and fails on paths with spaces | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#796](https://github.com/aws-cloudformation/cloudformation-guard/issues/796) [BUG] Action output `report` is documented but never set | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#795](https://github.com/aws-cloudformation/cloudformation-guard/issues/795) [BUG] GitHub Action on `main` crashes on load: `dist/index.js` and `dist/guard_bg.wasm` a… | 0 | 2026-12-16 | 2026-12-16 | — |
-| ✅ Resolved | [#744](https://github.com/aws-cloudformation/cloudformation-guard/issues/744) [BUG] Capitalized YAML booleans ('True', 'TRUE', 'Yes', etc.) are parsed as strings, caus… | 0 | 2026-09-09 | 2026-11-21 | — |
-| ✅ Resolved | [#743](https://github.com/aws-cloudformation/cloudformation-guard/issues/743) [Enhancement] Support YAML anchors and aliases (*anchor / &anchor) | 0 | 2026-09-09 | 2026-12-16 | — |
+| ✅ Resolved | [#744](https://github.com/aws-cloudformation/cloudformation-guard/issues/744) [BUG] Capitalized YAML booleans ('True', 'TRUE', 'Yes', etc.) are parsed as strings, caus… | 1 | 2026-09-09 | 2026-12-18 | — |
+| ✅ Resolved | [#743](https://github.com/aws-cloudformation/cloudformation-guard/issues/743) [Enhancement] Support YAML anchors and aliases (*anchor / &anchor) | 1 | 2026-09-09 | 2026-12-18 | — |
 
 </details>
 
@@ -278,10 +268,10 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | 🏷️ Triaged | [#1346](https://github.com/aws-samples/aws-cdk-examples/issues/1346) Remove SSH access from `0.0.0.0/0` in the remaining examples | 0 | 2026-12-16 | 2026-12-17 | `needs-triage` |
 | ⏳ No response yet | [#1344](https://github.com/aws-samples/aws-cdk-examples/issues/1344) CI does not run Go or Python tests, and five test suites no longer work | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#1343](https://github.com/aws-samples/aws-cdk-examples/issues/1343) Four examples fail to install or synth from a clean checkout | 0 | 2026-12-16 | 2026-12-16 | — |
-| ✅ Resolved | [#1347](https://github.com/aws-samples/aws-cdk-examples/issues/1347) Most examples are missing from the language README pages | 1 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#1345](https://github.com/aws-samples/aws-cdk-examples/issues/1345) Some pull requests pass CI without building any example | 2 | 2026-12-16 | 2026-12-17 | `wontfix` |
-| ✅ Resolved | [#1342](https://github.com/aws-samples/aws-cdk-examples/issues/1342) Examples use Lambda runtimes that can no longer be created (python3.6, python3.7, java8,… | 1 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#1312](https://github.com/aws-samples/aws-cdk-examples/issues/1312) typescript/ec2-instance: deploys unreachable SSH with port 22 open to 0.0.0.0/0 | 1 | 2026-08-26 | 2026-09-07 | — |
+| ✅ Resolved | [#1347](https://github.com/aws-samples/aws-cdk-examples/issues/1347) Most examples are missing from the language README pages | 2 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#1345](https://github.com/aws-samples/aws-cdk-examples/issues/1345) Some pull requests pass CI without building any example | 3 | 2026-12-16 | 2026-12-18 | `wontfix` |
+| ✅ Resolved | [#1342](https://github.com/aws-samples/aws-cdk-examples/issues/1342) Examples use Lambda runtimes that can no longer be created (python3.6, python3.7, java8,… | 2 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#1312](https://github.com/aws-samples/aws-cdk-examples/issues/1312) typescript/ec2-instance: deploys unreachable SSH with port 22 open to 0.0.0.0/0 | 2 | 2026-08-26 | 2026-12-18 | — |
 
 </details>
 
@@ -325,7 +315,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 |---|---|--:|---|---|---|
 | ⏳ No response yet | [#237](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector/issues/237) [Bug] Inspector SBOM generator is not checked after installation | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#236](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector/issues/236) [Bug] `threshold_fixable_only` miscounts vulnerabilities and can let a critical finding t… | 0 | 2026-12-16 | 2026-12-16 | — |
-| ✅ Resolved | [#217](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector/issues/217) fix(outputs): Fix dockerile typo in output names, document outputs in README, and add opt… | 3 | 2026-09-09 | 2026-10-23 | — |
+| ✅ Resolved | [#217](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector/issues/217) fix(outputs): Fix dockerile typo in output names, document outputs in README, and add opt… | 4 | 2026-09-09 | 2026-12-18 | — |
 | ✅ Resolved | [#103](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector/issues/103) Docker Vulnerabilites | 3 | 2024-11-07 | 2024-11-08 | `triage` |
 
 </details>
@@ -347,15 +337,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 |---|---|--:|---|---|---|
 | 💤 Stale | [#23](https://github.com/awslabs/sustainability-scanner/issues/23) feat(cli): Add failure threshold options, fix multi-template JSON output, and improve err… | 0 | 2026-09-09 | 2026-09-09 | — |
 | ✅ Resolved | [#21](https://github.com/awslabs/sustainability-scanner/issues/21) Update Docker Image | 0 | 2025-05-02 | 2025-08-07 | — |
-
-</details>
-
-<details>
-<summary>📦 <strong>milanm/DevOps-Roadmap</strong> · 1 raised · 1 open</summary>
-
-| Status | Issue | 💬 | Opened | Updated | Labels |
-|---|---|--:|---|---|---|
-| ⏳ No response yet | [#84](https://github.com/milanm/DevOps-Roadmap/issues/84) Dead links and outdated redirects | 0 | 2026-12-18 | 2026-12-18 | — |
 
 </details>
 
@@ -400,16 +381,16 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
-| ✅ Resolved | [#5191](https://github.com/aws-cloudformation/cfn-lint/issues/5191) Performance: use a dictionary lookup for child rules | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5190](https://github.com/aws-cloudformation/cfn-lint/issues/5190) Docs: `customize_specifications.md` uses `IncludedResourceTypes`, but the key is `Include… | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5189](https://github.com/aws-cloudformation/cfn-lint/issues/5189) The documented `cat template.yaml \| cfn-lint -` command fails | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5188](https://github.com/aws-cloudformation/cfn-lint/issues/5188) W4005 rejects `include_checks` and `parameters` in template metadata, although they work | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5187](https://github.com/aws-cloudformation/cfn-lint/issues/5187) With `merge_configs`, `configure_rules` in `.cfnlintrc` overrides the command line | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5186](https://github.com/aws-cloudformation/cfn-lint/issues/5186) `--parameter-files` also lints each template without the parameters | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#5185](https://github.com/aws-cloudformation/cfn-lint/issues/5185) Custom rules misread values that contain `ERROR` or `WARN`, so some never report | 0 | 2026-12-16 | 2026-12-17 | — |
-| ✅ Resolved | [#4694](https://github.com/aws-cloudformation/cfn-lint/issues/4694) [BUG] Unhandled IndexError crash when Fn::GetAtt string form lacks an attribute dot | 0 | 2026-09-09 | 2026-09-10 | — |
-| ✅ Resolved | [#4693](https://github.com/aws-cloudformation/cfn-lint/issues/4693) [BUG] Out-of-bounds Fn::Select on literal list silently passes linting, causing deploy-ti… | 0 | 2026-09-09 | 2026-09-10 | — |
-| ✅ Resolved | [#4692](https://github.com/aws-cloudformation/cfn-lint/issues/4692) [BUG] E1050 false positive on SSM dynamic references containing hyphens due to unescaped… | 0 | 2026-09-09 | 2026-09-10 | — |
+| ✅ Resolved | [#5191](https://github.com/aws-cloudformation/cfn-lint/issues/5191) Performance: use a dictionary lookup for child rules | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5190](https://github.com/aws-cloudformation/cfn-lint/issues/5190) Docs: `customize_specifications.md` uses `IncludedResourceTypes`, but the key is `Include… | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5189](https://github.com/aws-cloudformation/cfn-lint/issues/5189) The documented `cat template.yaml \| cfn-lint -` command fails | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5188](https://github.com/aws-cloudformation/cfn-lint/issues/5188) W4005 rejects `include_checks` and `parameters` in template metadata, although they work | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5187](https://github.com/aws-cloudformation/cfn-lint/issues/5187) With `merge_configs`, `configure_rules` in `.cfnlintrc` overrides the command line | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5186](https://github.com/aws-cloudformation/cfn-lint/issues/5186) `--parameter-files` also lints each template without the parameters | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#5185](https://github.com/aws-cloudformation/cfn-lint/issues/5185) Custom rules misread values that contain `ERROR` or `WARN`, so some never report | 1 | 2026-12-16 | 2026-12-18 | — |
+| ✅ Resolved | [#4694](https://github.com/aws-cloudformation/cfn-lint/issues/4694) [BUG] Unhandled IndexError crash when Fn::GetAtt string form lacks an attribute dot | 1 | 2026-09-09 | 2026-12-18 | — |
+| ✅ Resolved | [#4693](https://github.com/aws-cloudformation/cfn-lint/issues/4693) [BUG] Out-of-bounds Fn::Select on literal list silently passes linting, causing deploy-ti… | 1 | 2026-09-09 | 2026-12-18 | — |
+| ✅ Resolved | [#4692](https://github.com/aws-cloudformation/cfn-lint/issues/4692) [BUG] E1050 false positive on SSM dynamic references containing hyphens due to unescaped… | 1 | 2026-09-09 | 2026-12-18 | — |
 
 </details>
 
@@ -430,7 +411,16 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
 | ✅ Resolved | [#10295](https://github.com/nilbuild/developer-roadmap/issues/10295) [Docs]: Fix broken TOC anchor and unclosed &lt;p&gt; tags in contributing.md | 0 | 2026-09-09 | 2026-09-10 | — |
-| ✅ Resolved | [#10294](https://github.com/nilbuild/developer-roadmap/issues/10294) [Bug]: Multiple edge-case bugs and data truncation risks in sync and cleanup scripts | 1 | 2026-09-09 | 2026-09-10 | — |
+| ✅ Resolved | [#10294](https://github.com/nilbuild/developer-roadmap/issues/10294) [Bug]: Multiple edge-case bugs and data truncation risks in sync and cleanup scripts | 2 | 2026-09-09 | 2026-12-18 | — |
+
+</details>
+
+<details>
+<summary>📦 <strong>milanm/DevOps-Roadmap</strong> · 1 raised · 0 open</summary>
+
+| Status | Issue | 💬 | Opened | Updated | Labels |
+|---|---|--:|---|---|---|
+| ✅ Resolved | [#84](https://github.com/milanm/DevOps-Roadmap/issues/84) Dead links and outdated redirects | 2 | 2026-12-18 | 2026-12-18 | — |
 
 </details>
 
