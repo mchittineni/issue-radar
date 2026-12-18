@@ -13,6 +13,9 @@ from issue_radar.status import STATUS_ORDER, format_duration, parse_time, respon
 
 START = "<!-- START_ISSUE_RADAR -->"
 END = "<!-- END_ISSUE_RADAR -->"
+# The stat badges sit inline in the README header, on the same line as the static badges.
+BADGES_START = "<!-- START_ISSUE_RADAR_BADGES -->"
+BADGES_END = "<!-- END_ISSUE_RADAR_BADGES -->"
 TITLE_LIMIT = 90
 RECENT_LIMIT = 40
 
@@ -185,18 +188,8 @@ def render_report(
     stats = summarize(issues, config.user, now, config.stale_days)
     groups = _by_repo(issues)
     changed = snapshot.get("changed_at", "")
-
     lines = [
         START,
-        " ".join(
-            [
-                badge("Last change", changed[:16].replace("T", " ") + " UTC", "blue"),
-                badge("Issues raised", str(stats["total"]), "6f42c1"),
-                badge("Open", str(stats["open"]), "2ea44f"),
-                badge("Projects", str(stats["projects"]), "f1c40f"),
-            ]
-        ),
-        "",
         "**Jump to** · [📊 Glance](#-at-a-glance) · [🔔 Activity](#-recent-activity)"
         " · [🙋 Needs your reply](#-needs-your-reply) · [📦 Projects](#-by-project)"
         " · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)",
@@ -223,19 +216,34 @@ def render_report(
     return "\n".join(lines)
 
 
-def replace_block(text: str, block: str) -> str:
+def render_badges(snapshot: dict[str, Any], config: Config, now: datetime) -> str:
+    """The inline stat badges for the README header, markers included."""
+    stats = summarize(snapshot["issues"], config.user, now, config.stale_days)
+    changed = snapshot.get("changed_at", "")
+    badges = [
+        badge("Last change", changed[:16].replace("T", " ") + " UTC", "blue"),
+        badge("Issues raised", str(stats["total"]), "6f42c1"),
+        badge("Open", str(stats["open"]), "2ea44f"),
+        badge("Projects", str(stats["projects"]), "f1c40f"),
+    ]
+    return BADGES_START + " ".join(badges) + BADGES_END
+
+
+def replace_block(text: str, block: str, start: str = START, end: str = END) -> str:
     """Swap the generated block inside ``text``; both markers must be present once."""
-    if text.count(START) != 1 or text.count(END) != 1:
-        raise ValueError(f"README must contain {START} and {END} exactly once")
-    head, rest = text.split(START, 1)
-    _, tail = rest.split(END, 1)
+    if text.count(start) != 1 or text.count(end) != 1:
+        raise ValueError(f"README must contain {start} and {end} exactly once")
+    head, rest = text.split(start, 1)
+    _, tail = rest.split(end, 1)
     return head + block + tail
 
 
-def update_readme(path: Path, block: str) -> bool:
-    """Write the block into ``path``; return whether the file changed."""
+def update_readme(path: Path, block: str, badges: str | None = None) -> bool:
+    """Write the report (and the header badges, if given) into ``path``; return whether it changed."""
     text = path.read_text(encoding="utf-8")
     updated = replace_block(text, block)
+    if badges is not None:
+        updated = replace_block(updated, badges, BADGES_START, BADGES_END)
     if updated == text:
         return False
     path.write_text(updated, encoding="utf-8")

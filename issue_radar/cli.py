@@ -14,7 +14,7 @@ from issue_radar.changes import diff
 from issue_radar.collect import fetch_issues
 from issue_radar.config import load_config
 from issue_radar.github import GitHubError, GraphQLClient, token_from_env
-from issue_radar.render import render_report, update_readme
+from issue_radar.render import render_badges, render_report, update_readme
 from issue_radar.store import SNAPSHOT_SCHEMA, fingerprint, load_json, save_json
 
 log = logging.getLogger("issue_radar")
@@ -96,14 +96,16 @@ def run(args: argparse.Namespace) -> int:
                 save_json(config.activity_file, activity)
 
     block = render_report(snapshot, activity, config, now)
+    badges = render_badges(snapshot, config, now)
     readme = Path(args.readme) if args.readme else config.readme_file
     if args.dry_run and not args.readme:
-        print(block)
+        print(f"{badges}\n\n{block}")
     elif not readme.exists():
-        readme.write_text(f"# Issue Radar\n\n{block}\n", encoding="utf-8")
+        readme.write_text(f"# Issue Radar\n\n{badges}\n\n{block}\n", encoding="utf-8")
         log.info("created %s", readme)
     else:
-        log.info("%s %s", readme, "updated" if update_readme(readme, block) else "unchanged")
+        changed = update_readme(readme, block, badges)
+        log.info("%s %s", readme, "updated" if changed else "unchanged")
 
     write_step_summary(events, snapshot)
     return 0
