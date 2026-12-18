@@ -154,9 +154,15 @@ def _every_issue(groups: dict, stats: dict) -> list[str]:
 
 
 def _legend() -> list[str]:
-    lines = ["## 🧭 Status legend", "", "| Status | Meaning |", "|---|---|"]
+    lines = [
+        "<details>",
+        "<summary>🧭 <strong>Status legend</strong></summary>",
+        "",
+        "| Status | Meaning |",
+        "|---|---|",
+    ]
     lines += [f"| {s.emoji} {s.label} | {s.meaning} |" for s in STATUS_ORDER]
-    return lines
+    return [*lines, "", "</details>"]
 
 
 def render_report(snapshot: dict[str, Any], config: Config, now: datetime) -> str:
@@ -168,7 +174,7 @@ def render_report(snapshot: dict[str, Any], config: Config, now: datetime) -> st
         START,
         "**Jump to** · [📊 Glance](#-at-a-glance) · [🙋 Needs your reply](#-needs-your-reply)"
         " · [📦 Projects](#-by-project)"
-        " · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)",
+        " · [📂 Every issue](#-every-issue)",
         "",
     ]
     if not issues:

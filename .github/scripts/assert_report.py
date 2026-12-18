@@ -31,7 +31,11 @@ def check(text: str) -> list[str]:
         problems += [f"missing badge: {b}" for b in BADGES if f"![{b}]" not in header]
     if "No issues found" in block:
         return problems
-    problems += [f"missing section: {s}" for s in SECTIONS if f" {s}\n" not in block]
+    problems += [
+        f"missing section: {s}"
+        for s in SECTIONS
+        if f" {s}\n" not in block and f"<strong>{s}</strong>" not in block
+    ]
     if block.count("<details>") != block.count("</details>"):
         problems.append("unbalanced <details> tags")
 
