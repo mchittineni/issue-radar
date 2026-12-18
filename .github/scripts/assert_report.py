@@ -12,7 +12,6 @@ BADGES_START, BADGES_END = "<!-- START_ISSUE_RADAR_BADGES -->", "<!-- END_ISSUE_
 BADGES = ("Last change", "Issues raised", "Open", "Projects")
 SECTIONS = (
     "At a glance",
-    "Recent activity",
     "Needs your reply",
     "By project",
     "Every issue",
