@@ -1,0 +1,6 @@
+{
+  "user": "mchittineni",
+  "exclude_owners": [],
+  "stale_days": 90,
+  "activity_limit": 1000
+}

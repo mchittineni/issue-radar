@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Report a security vulnerability
+    url: https://github.com/mchittineni/issue-radar/security/advisories/new
+    about: Please report security issues privately, never in a public issue.
+  - name: 📦 Installation and setup help
+    url: https://github.com/mchittineni/issue-radar/blob/main/INSTALLATION.md
+    about: Tokens, configuration, the scheduled workflow, and troubleshooting.

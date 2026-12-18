@@ -1,0 +1,84 @@
+name: PR Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: 🧹 Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: ⬇️ Checkout Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+
+      - name: 📦 Install linters
+        run: pip install ruff pyyaml
+
+      - name: 🐍 Ruff
+        run: ruff check --output-format=github .
+
+      - name: 🐚 Shellcheck the wrapper
+        run: shellcheck --severity=warning scripts/run.sh
+
+      - name: ✅ Validate config and data
+        run: python .github/scripts/validate_repo.py
+
+  test:
+    name: 🧪 Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - name: ⬇️ Checkout Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: 🧪 Unit tests
+        run: python -m unittest discover -s tests -t . -v
+
+  smoke:
+    name: 🛰️ Report smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - name: ⬇️ Checkout Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+
+      - name: 🗂️ Re-render the committed snapshot
+        run: |
+          cp README.md "$RUNNER_TEMP/README.md"
+          python -m issue_radar --offline --readme "$RUNNER_TEMP/README.md"
+          python .github/scripts/assert_report.py "$RUNNER_TEMP/README.md"
+
+      - name: 🔎 Live search (dry run, writes nothing)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m issue_radar --dry-run > "$RUNNER_TEMP/report.md"
+          python .github/scripts/assert_report.py "$RUNNER_TEMP/report.md"

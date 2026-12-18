@@ -1,0 +1,47 @@
+# Issue Radar: project metadata and tool configuration.
+#
+# The tracker is a scheduled job that runs with `python -m issue_radar`. It uses only the
+# standard library, so there is nothing to install to run it.
+
+[project]
+name = "issue-radar"
+version = "0.1.0"
+description = "Track every issue you raised on public open-source repositories, and report where each one stands."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Manideep Chittineni" }]
+keywords = ["github", "issues", "open-source", "dashboard", "github-actions"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Bug Tracking",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pre-commit>=4.0.0", "ruff>=0.9.0"]
+
+[project.urls]
+Homepage = "https://github.com/mchittineni/issue-radar"
+Issues = "https://github.com/mchittineni/issue-radar/issues"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF"]
+ignore = [
+  "E501",   # long Markdown template strings read better unwrapped
+  "RUF001", # the report uses typographic characters on purpose
+  "RUF002",
+  "RUF003",
+]
