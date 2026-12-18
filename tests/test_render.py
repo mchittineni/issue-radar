@@ -4,7 +4,18 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from issue_radar.config import Config
-from issue_radar.render import END, START, badge, escape, render_report, replace_block, update_readme
+from issue_radar.render import (
+    BADGES_END,
+    BADGES_START,
+    END,
+    START,
+    badge,
+    escape,
+    render_badges,
+    render_report,
+    replace_block,
+    update_readme,
+)
 from tests.fixtures import ME, issue
 
 NOW = datetime(2026, 12, 10, tzinfo=UTC)
@@ -103,6 +114,24 @@ class RenderTest(unittest.TestCase):
         self.assertEqual(replace_block(text, f"{START}new{END}"), f"head\n{START}new{END}\ntail\n")
         with self.assertRaises(ValueError):
             replace_block("no markers", "x")
+
+    def test_badges_are_inline_and_outside_the_report(self):
+        badges = render_badges(snapshot([issue()]), CONFIG, NOW)
+        self.assertTrue(badges.startswith(BADGES_START) and badges.endswith(BADGES_END))
+        self.assertNotIn("\n", badges)
+        for label in ("Last%20change", "Issues%20raised-1-", "Open-1-", "Projects-1-"):
+            self.assertIn(label, badges)
+        self.assertNotIn("img.shields.io", render_report(snapshot([issue()]), [], CONFIG, NOW))
+
+    def test_update_readme_fills_header_badges(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "README.md"
+            path.write_text(f"![License](x) {BADGES_START}{BADGES_END}\n{START}{END}\n", encoding="utf-8")
+            self.assertTrue(update_readme(path, f"{START}r{END}", f"{BADGES_START}b{BADGES_END}"))
+            self.assertEqual(
+                path.read_text(encoding="utf-8"),
+                f"![License](x) {BADGES_START}b{BADGES_END}\n{START}r{END}\n",
+            )
 
     def test_update_readme_reports_changes(self):
         with tempfile.TemporaryDirectory() as tmp:
