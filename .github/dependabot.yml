@@ -1,0 +1,17 @@
+version: 2
+
+updates:
+  # The tracker has no Python dependencies; only the pinned Actions need updating.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+      time: "06:00"
+      timezone: "Etc/UTC"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "github-actions"]
+    commit-message:
+      prefix: "ci(deps)"
+    groups:
+      actions-all:
+        patterns: ["*"]
