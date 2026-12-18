@@ -95,7 +95,7 @@ def run(args: argparse.Namespace) -> int:
             if events or not config.activity_file.exists():
                 save_json(config.activity_file, activity)
 
-    block = render_report(snapshot, activity, config, now)
+    block = render_report(snapshot, config, now)
     badges = render_badges(snapshot, config, now)
     readme = Path(args.readme) if args.readme else config.readme_file
     if args.dry_run and not args.readme:

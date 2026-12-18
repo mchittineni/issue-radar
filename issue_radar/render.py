@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
 from issue_radar.config import Config
-from issue_radar.status import STATUS_ORDER, format_duration, parse_time, responded, summarize
+from issue_radar.status import STATUS_ORDER, format_duration, responded, summarize
 
 START = "<!-- START_ISSUE_RADAR -->"
 END = "<!-- END_ISSUE_RADAR -->"
@@ -17,7 +17,6 @@ END = "<!-- END_ISSUE_RADAR -->"
 BADGES_START = "<!-- START_ISSUE_RADAR_BADGES -->"
 BADGES_END = "<!-- END_ISSUE_RADAR_BADGES -->"
 TITLE_LIMIT = 90
-RECENT_LIMIT = 40
 
 
 def escape(text: str, limit: int | None = None) -> str:
@@ -65,26 +64,6 @@ def _glance(stats: dict[str, Any]) -> list[str]:
         "<sub>Response rate counts an issue as answered once a person other than you replies,"
         " it is assigned, a pull request is linked, or it is closed.</sub>",
     ]
-
-
-def _recent(activity: list[dict[str, Any]], now: datetime, days: int, since: str) -> list[str]:
-    cutoff = now - timedelta(days=days)
-    recent = [e for e in activity if parse_time(e["at"]) >= cutoff][:RECENT_LIMIT]
-    lines = [
-        "## 🔔 Recent activity",
-        "",
-        f"<sub>Changes detected in the last {days} days, newest first.</sub>",
-        "",
-    ]
-    if not recent:
-        lines.append(f"_Nothing new in the last {days} days. Tracking since {day(since)}._")
-        return lines
-    lines += ["| Detected | Project | Issue | What changed |", "|---|---|---|---|"]
-    for e in recent:
-        lines.append(
-            f"| {day(e['at'])} | {escape(e['repo'])} | {_issue_link(e)} | {e['emoji']} {escape(e['detail'])} |"
-        )
-    return lines
 
 
 def _awaiting(issues: list[dict[str, Any]], stats: dict[str, Any]) -> list[str]:
@@ -180,18 +159,15 @@ def _legend() -> list[str]:
     return lines
 
 
-def render_report(
-    snapshot: dict[str, Any], activity: list[dict[str, Any]], config: Config, now: datetime
-) -> str:
+def render_report(snapshot: dict[str, Any], config: Config, now: datetime) -> str:
     """The full generated block, markers included."""
     issues = snapshot["issues"]
     stats = summarize(issues, config.user, now, config.stale_days)
     groups = _by_repo(issues)
-    changed = snapshot.get("changed_at", "")
     lines = [
         START,
-        "**Jump to** · [📊 Glance](#-at-a-glance) · [🔔 Activity](#-recent-activity)"
-        " · [🙋 Needs your reply](#-needs-your-reply) · [📦 Projects](#-by-project)"
+        "**Jump to** · [📊 Glance](#-at-a-glance) · [🙋 Needs your reply](#-needs-your-reply)"
+        " · [📦 Projects](#-by-project)"
         " · [📂 Every issue](#-every-issue) · [🧭 Legend](#-status-legend)",
         "",
     ]
@@ -201,7 +177,6 @@ def render_report(
 
     for section in (
         _glance(stats),
-        _recent(activity, now, config.recent_days, snapshot.get("tracking_since", changed)),
         _awaiting(issues, stats),
         _projects(groups, snapshot["repositories"], stats),
         _every_issue(groups, stats),

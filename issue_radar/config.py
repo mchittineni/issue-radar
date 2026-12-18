@@ -21,7 +21,6 @@ class Config:
     user: str
     exclude_owners: tuple[str, ...] = ()
     stale_days: int = 90
-    recent_days: int = 14
     activity_limit: int = 1000
     snapshot_file: Path = Path("data/issues.json")
     activity_file: Path = Path("data/activity.json")
@@ -67,6 +66,5 @@ def load_config(path: str | Path, *, user_override: str | None = None) -> Config
         user=user,
         exclude_owners=tuple(_login(o, "exclude_owners[]") for o in owners),
         stale_days=_positive_int(raw, "stale_days", 90),
-        recent_days=_positive_int(raw, "recent_days", 14),
         activity_limit=_positive_int(raw, "activity_limit", 1000),
     )
