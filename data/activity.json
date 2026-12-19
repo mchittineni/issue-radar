@@ -1,5 +1,38 @@
 [
   {
+    "at": "2026-12-19T17:11:06Z",
+    "key": "aws-samples/aws-incident-response-playbooks#18",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 18,
+    "title": "Credential compromise: temporary credentials created from the stolen key stay valid after it is deactivated",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/18",
+    "kind": "closed",
+    "emoji": "✅",
+    "detail": "Closed as completed"
+  },
+  {
+    "at": "2026-12-19T17:11:06Z",
+    "key": "aws-samples/aws-incident-response-playbooks#18",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 18,
+    "title": "Credential compromise: temporary credentials created from the stolen key stay valid after it is deactivated",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/18",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request aws-samples/aws-incident-response-playbooks#27"
+  },
+  {
+    "at": "2026-12-19T17:11:06Z",
+    "key": "cdklabs/cdk-nag#2399",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2399,
+    "title": "bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or throw",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2399",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from cordis12"
+  },
+  {
     "at": "2026-12-18T17:45:04Z",
     "key": "aws-actions/sustainability-scanner#11",
     "repo": "aws-actions/sustainability-scanner",

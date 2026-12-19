@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--18%2017%3A45%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-90-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--19%2017%3A11%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-89-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -26,7 +26,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | 📝 Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 🗨️ Awaiting you | 💬 Response rate | ⏱️ Median first reply | 🏁 Median time to close | 📦 Projects |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **141** | **90** | **51** | **0** | **3** | **48%** | **5 h** | **7 d** | **29** |
+| **141** | **89** | **52** | **0** | **4** | **48%** | **5 h** | **6 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
 
@@ -34,6 +34,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 <sub>Open issues whose latest comment is from someone else.</sub>
 
+- **cdklabs/cdk-nag** [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… · [latest comment](https://github.com/cdklabs/cdk-nag/issues/2399#issuecomment-7862794997) from **cordis12** on 2026-12-19
 - **nomadicmehul/CloudCaptain** [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/350#issuecomment-7804053268) from **14aczapla** on 2026-12-17
 - **nomadicmehul/CloudCaptain** [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/351#issuecomment-7783115423) from **GuerinecheMI** on 2026-12-16
 - **nomadicmehul/CloudCaptain** [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/346#issuecomment-7748447546) from **akx-vishnu** on 2026-12-15
@@ -46,15 +47,15 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 |---|--:|--:|--:|--:|--:|--:|---|
 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 13 | 4 | 0 | 17/17 | 2026-12-18 |
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
-| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,136 | 8 | 8 | 0 | 0 | 1/8 | 2026-12-18 |
+| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,136 | 8 | 7 | 1 | 0 | 1/8 | 2026-12-19 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
 | [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 33 | 5 | 5 | 0 | 0 | 0/5 | 2026-12-18 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
 | [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-18 |
+| [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-19 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,661 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
-| [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-16 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 97 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
@@ -63,16 +64,16 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) | 124 | 2 | 1 | 1 | 0 | 1/2 | 2026-09-09 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,281 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,282 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,519 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,520 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,644 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,091 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,122 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,121 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,125 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 547 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,861 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,865 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -123,7 +124,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
-<summary>📦 <strong>aws-samples/aws-incident-response-playbooks</strong> · 8 raised · 8 open</summary>
+<summary>📦 <strong>aws-samples/aws-incident-response-playbooks</strong> · 8 raised · 7 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
@@ -134,7 +135,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#21](https://github.com/aws-samples/aws-incident-response-playbooks/issues/21) Athena queries that fail or use the wrong columns | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#20](https://github.com/aws-samples/aws-incident-response-playbooks/issues/20) Two AWS CLI commands fail argument parsing | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#19](https://github.com/aws-samples/aws-incident-response-playbooks/issues/19) The Validate Playbooks workflow has failed on every run since June | 0 | 2026-12-18 | 2026-12-18 | — |
-| 💬 Waiting on maintainers | [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… | 3 | 2026-12-18 | 2026-12-18 | — |
+| ✅ Resolved | [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… | 3 | 2026-12-18 | 2026-12-19 | — |
 
 </details>
 
@@ -225,6 +226,18 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
+<summary>📦 <strong>cdklabs/cdk-nag</strong> · 4 raised · 4 open</summary>
+
+| Status | Issue | 💬 | Opened | Updated | Labels |
+|---|---|--:|---|---|---|
+| ⏳ No response yet | [#2402](https://github.com/cdklabs/cdk-nag/issues/2402) doc: developer docs still describe v2 APIs | 0 | 2026-12-16 | 2026-12-16 | — |
+| ⏳ No response yet | [#2401](https://github.com/cdklabs/cdk-nag/issues/2401) bug: `S3DefaultEncryptionKMS` reports DSSE-KMS buckets as non-compliant | 0 | 2026-12-16 | 2026-12-16 | — |
+| ⏳ No response yet | [#2400](https://github.com/cdklabs/cdk-nag/issues/2400) bug: `EC2RestrictedCommonPorts` misses IPv6 and protocol `6`, and flags private sources | 0 | 2026-12-16 | 2026-12-16 | — |
+| 🗨️ Awaiting you | [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… | 1 | 2026-12-16 | 2026-12-19 | — |
+
+</details>
+
+<details>
 <summary>📦 <strong>Lets-DevOps/awesome-learning</strong> · 4 raised · 4 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
@@ -245,18 +258,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#448](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/448) [BUG] inspector_org: Delete only processes the first 20 accounts, and enabling cannot fin… | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#447](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447) [BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calli… | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#446](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/446) [BUG] Six solutions disable their service org-wide on every CloudFormation Delete, ignori… | 0 | 2026-12-18 | 2026-12-18 | — |
-
-</details>
-
-<details>
-<summary>📦 <strong>cdklabs/cdk-nag</strong> · 4 raised · 4 open</summary>
-
-| Status | Issue | 💬 | Opened | Updated | Labels |
-|---|---|--:|---|---|---|
-| ⏳ No response yet | [#2402](https://github.com/cdklabs/cdk-nag/issues/2402) doc: developer docs still describe v2 APIs | 0 | 2026-12-16 | 2026-12-16 | — |
-| ⏳ No response yet | [#2401](https://github.com/cdklabs/cdk-nag/issues/2401) bug: `S3DefaultEncryptionKMS` reports DSSE-KMS buckets as non-compliant | 0 | 2026-12-16 | 2026-12-16 | — |
-| ⏳ No response yet | [#2400](https://github.com/cdklabs/cdk-nag/issues/2400) bug: `EC2RestrictedCommonPorts` misses IPv6 and protocol `6`, and flags private sources | 0 | 2026-12-16 | 2026-12-16 | — |
-| ⏳ No response yet | [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… | 0 | 2026-12-16 | 2026-12-16 | — |
 
 </details>
 

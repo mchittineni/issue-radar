@@ -3,11 +3,11 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-18T17:45:04Z",
+  "changed_at": "2026-12-19T17:11:06Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
-      "stars": 96,
+      "stars": 97,
       "archived": false,
       "language": null
     },
@@ -37,7 +37,7 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2645,
+      "stars": 2644,
       "archived": false,
       "language": "Python"
     },
@@ -85,13 +85,13 @@
     },
     "cdklabs/cdk-nag": {
       "url": "https://github.com/cdklabs/cdk-nag",
-      "stars": 1058,
+      "stars": 1059,
       "archived": false,
       "language": "TypeScript"
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43854,
+      "stars": 43865,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3281,
+      "stars": 3282,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50513,
+      "stars": 50520,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21122,
+      "stars": 21125,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374095,
+      "stars": 374121,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1302,11 +1302,11 @@
       "number": 18,
       "title": "Credential compromise: temporary credentials created from the stolen key stay valid after it is deactivated",
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/18",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T00:40:53Z",
-      "updated_at": "2026-12-18T12:04:08Z",
-      "closed_at": null,
+      "updated_at": "2026-12-19T07:35:25Z",
+      "closed_at": "2026-12-19T07:35:25Z",
       "locked": false,
       "labels": [],
       "assignees": [
@@ -1324,7 +1324,15 @@
         "author": "phillisf",
         "at": "2026-12-18T03:17:20Z"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "aws-samples/aws-incident-response-playbooks",
+          "number": 27,
+          "url": "https://github.com/aws-samples/aws-incident-response-playbooks/pull/27",
+          "state": "MERGED",
+          "title": "fix(playbooks): Revoke and trace temporary credentials derived from a…"
+        }
+      ]
     },
     {
       "key": "aws-samples/aws-incident-response-playbooks#19",
@@ -1843,15 +1851,23 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-16T15:13:30Z",
-      "updated_at": "2026-12-16T15:13:30Z",
+      "updated_at": "2026-12-19T07:02:44Z",
       "closed_at": null,
       "locked": false,
       "labels": [],
       "assignees": [],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "cordis12",
+        "bot": false,
+        "at": "2026-12-19T07:02:44Z",
+        "url": "https://github.com/cdklabs/cdk-nag/issues/2399#issuecomment-7862794997"
+      },
+      "first_response": {
+        "author": "cordis12",
+        "at": "2026-12-19T07:02:44Z"
+      },
       "linked_prs": []
     },
     {
