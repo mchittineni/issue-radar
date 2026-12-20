@@ -47,14 +47,14 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 |---|--:|--:|--:|--:|--:|--:|---|
 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 13 | 4 | 0 | 17/17 | 2026-12-18 |
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
-| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,136 | 8 | 7 | 1 | 0 | 1/8 | 2026-12-19 |
+| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,137 | 8 | 7 | 1 | 0 | 1/8 | 2026-12-19 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
 | [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 33 | 5 | 5 | 0 | 0 | 0/5 | 2026-12-18 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
 | [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-18 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 3/4 | 2026-12-19 |
-| [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,661 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
+| [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,660 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 97 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
@@ -66,14 +66,14 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
 | [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,282 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,524 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,528 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,643 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,156 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,128 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,189 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,130 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 547 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,871 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,872 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
