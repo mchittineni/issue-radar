@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-19T17:11:06Z",
+  "changed_at": "2026-12-20T05:16:08Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -37,7 +37,7 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2644,
+      "stars": 2643,
       "archived": false,
       "language": "Python"
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43865,
+      "stars": 43871,
       "archived": false,
       "language": "C"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50520,
+      "stars": 50524,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21125,
+      "stars": 21128,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374121,
+      "stars": 374156,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1888,7 +1888,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "cdklabs/cdk-nag",
+          "number": 2404,
+          "url": "https://github.com/cdklabs/cdk-nag/pull/2404",
+          "state": "OPEN",
+          "title": "fix(ec2): handle ipv6 sources and protocol 6 in EC2RestrictedCommonPorts"
+        }
+      ]
     },
     {
       "key": "cdklabs/cdk-nag#2401",
@@ -1908,7 +1916,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "cdklabs/cdk-nag",
+          "number": 2403,
+          "url": "https://github.com/cdklabs/cdk-nag/pull/2403",
+          "state": "OPEN",
+          "title": "fix(s3): accept aws:kms:dsse in S3DefaultEncryptionKMS"
+        }
+      ]
     },
     {
       "key": "cdklabs/cdk-nag#2402",
@@ -3136,7 +3152,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "Lets-DevOps/awesome-learning",
+          "number": 58,
+          "url": "https://github.com/Lets-DevOps/awesome-learning/pull/58",
+          "state": "OPEN",
+          "title": "Remove the broken Dockerfile for beginners link"
+        }
+      ]
     },
     {
       "key": "Lets-DevOps/awesome-learning#55",

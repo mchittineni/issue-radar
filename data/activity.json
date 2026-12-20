@@ -1,5 +1,38 @@
 [
   {
+    "at": "2026-12-20T05:16:08Z",
+    "key": "cdklabs/cdk-nag#2400",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2400,
+    "title": "bug: `EC2RestrictedCommonPorts` misses IPv6 and protocol `6`, and flags private sources",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2400",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request cdklabs/cdk-nag#2404"
+  },
+  {
+    "at": "2026-12-20T05:16:08Z",
+    "key": "cdklabs/cdk-nag#2401",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2401,
+    "title": "bug: `S3DefaultEncryptionKMS` reports DSSE-KMS buckets as non-compliant",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2401",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request cdklabs/cdk-nag#2403"
+  },
+  {
+    "at": "2026-12-20T05:16:08Z",
+    "key": "Lets-DevOps/awesome-learning#54",
+    "repo": "Lets-DevOps/awesome-learning",
+    "number": 54,
+    "title": "Link without a scheme at README.md:134 renders as a broken relative link",
+    "url": "https://github.com/Lets-DevOps/awesome-learning/issues/54",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request Lets-DevOps/awesome-learning#58"
+  },
+  {
     "at": "2026-12-19T17:11:06Z",
     "key": "aws-samples/aws-incident-response-playbooks#18",
     "repo": "aws-samples/aws-incident-response-playbooks",
