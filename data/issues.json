@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-20T05:16:08Z",
+  "changed_at": "2026-12-21T05:52:18Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -13,7 +13,7 @@
     },
     "awelist/awesome-cicd": {
       "url": "https://github.com/awelist/awesome-cicd",
-      "stars": 33,
+      "stars": 32,
       "archived": false,
       "language": "Python"
     },
@@ -37,7 +37,7 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2643,
+      "stars": 2644,
       "archived": false,
       "language": "Python"
     },
@@ -55,7 +55,7 @@
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1136,
+      "stars": 1137,
       "archived": false,
       "language": null
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43871,
+      "stars": 43875,
       "archived": false,
       "language": "C"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50524,
+      "stars": 50538,
       "archived": false,
       "language": "Go"
     },
@@ -157,19 +157,19 @@
     },
     "Lets-DevOps/awesome-learning": {
       "url": "https://github.com/Lets-DevOps/awesome-learning",
-      "stars": 1661,
+      "stars": 1660,
       "archived": false,
       "language": null
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21128,
+      "stars": 21130,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374156,
+      "stars": 374202,
       "archived": false,
       "language": "TypeScript"
     },
@@ -267,18 +267,28 @@
       "number": 51,
       "title": "Scheduled link check never runs: `output` is set twice, so every weekly issue says \"(No report file found)\"",
       "url": "https://github.com/awelist/awesome-cicd/issues/51",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T10:40:36Z",
-      "updated_at": "2026-12-18T10:40:36Z",
-      "closed_at": null,
-      "locked": false,
+      "updated_at": "2026-12-21T01:24:32Z",
+      "closed_at": "2026-12-21T01:24:28Z",
+      "locked": true,
       "labels": [],
-      "assignees": [],
+      "assignees": [
+        "brandonhimpfen"
+      ],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "brandonhimpfen",
+        "bot": false,
+        "at": "2026-12-21T01:24:28Z",
+        "url": "https://github.com/awelist/awesome-cicd/issues/51#issuecomment-7898581697"
+      },
+      "first_response": {
+        "author": "brandonhimpfen",
+        "at": "2026-12-21T01:24:28Z"
+      },
       "linked_prs": []
     },
     {
@@ -327,14 +337,16 @@
       "number": 54,
       "title": "License badge text and target disagree (CC0 vs CC BY-SA)",
       "url": "https://github.com/awelist/awesome-cicd/issues/54",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T10:40:51Z",
-      "updated_at": "2026-12-18T10:40:51Z",
-      "closed_at": null,
-      "locked": false,
+      "updated_at": "2026-12-21T01:32:14Z",
+      "closed_at": "2026-12-21T01:32:06Z",
+      "locked": true,
       "labels": [],
-      "assignees": [],
+      "assignees": [
+        "brandonhimpfen"
+      ],
       "reactions": 0,
       "comments": 0,
       "last_comment": null,
@@ -3428,11 +3440,11 @@
       "number": 342,
       "title": "[Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/342",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:42Z",
-      "updated_at": "2026-12-18T12:12:32Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:12Z",
+      "closed_at": "2026-12-21T05:04:12Z",
       "locked": false,
       "labels": [
         "bug",
@@ -3456,7 +3468,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3467,11 +3479,11 @@
       "number": 343,
       "title": "[Outdated]: The Azure exam guide lists retired exams as current",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/343",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:43Z",
-      "updated_at": "2026-12-18T12:12:33Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:12Z",
+      "closed_at": "2026-12-21T05:04:12Z",
       "locked": false,
       "labels": [
         "content",
@@ -3495,7 +3507,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3506,11 +3518,11 @@
       "number": 344,
       "title": "[Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02)",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/344",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:44Z",
-      "updated_at": "2026-12-18T12:12:34Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:13Z",
+      "closed_at": "2026-12-21T05:04:13Z",
       "locked": false,
       "labels": [
         "content",
@@ -3534,7 +3546,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3545,11 +3557,11 @@
       "number": 345,
       "title": "[Outdated]: CodeCommit is open to new customers again",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/345",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:45Z",
-      "updated_at": "2026-12-18T12:12:35Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:13Z",
+      "closed_at": "2026-12-21T05:04:13Z",
       "locked": false,
       "labels": [
         "content",
@@ -3574,7 +3586,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3617,11 +3629,11 @@
       "number": 347,
       "title": "[Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/347",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:47Z",
-      "updated_at": "2026-12-18T12:12:35Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:13Z",
+      "closed_at": "2026-12-21T05:04:13Z",
       "locked": false,
       "labels": [
         "content",
@@ -3646,7 +3658,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3657,11 +3669,11 @@
       "number": 348,
       "title": "[Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/348",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:48Z",
-      "updated_at": "2026-12-18T12:12:36Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:14Z",
+      "closed_at": "2026-12-21T05:04:14Z",
       "locked": false,
       "labels": [
         "content",
@@ -3685,7 +3697,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3696,11 +3708,11 @@
       "number": 349,
       "title": "[Outdated]: The GCP exam guide has the wrong price, domains and validity",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/349",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:49Z",
-      "updated_at": "2026-12-18T12:12:37Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:14Z",
+      "closed_at": "2026-12-21T05:04:14Z",
       "locked": false,
       "labels": [
         "content",
@@ -3724,7 +3736,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3766,11 +3778,11 @@
       "number": 351,
       "title": "[Bug]: Keyboard focus stops on section markers that screen readers cannot see",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/351",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T14:38:52Z",
-      "updated_at": "2026-12-16T19:30:55Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:03:58Z",
+      "closed_at": "2026-12-21T05:03:58Z",
       "locked": false,
       "labels": [
         "accessibility",
@@ -3804,7 +3816,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 360,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/360",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "Fix: keep Bridge gutter section markers out of the tab order"
         }
       ]
@@ -3846,11 +3858,11 @@
       "number": 353,
       "title": "[Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/353",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-15T15:04:19Z",
-      "updated_at": "2026-12-18T12:12:39Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:15Z",
+      "closed_at": "2026-12-21T05:04:15Z",
       "locked": false,
       "labels": [
         "curriculum",
@@ -3875,7 +3887,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]
@@ -3886,11 +3898,11 @@
       "number": 358,
       "title": "[Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks",
       "url": "https://github.com/nomadicmehul/CloudCaptain/issues/358",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-16T10:26:14Z",
-      "updated_at": "2026-12-18T12:22:31Z",
-      "closed_at": null,
+      "updated_at": "2026-12-21T05:04:15Z",
+      "closed_at": "2026-12-21T05:04:15Z",
       "locked": false,
       "labels": [],
       "assignees": [],
@@ -3908,7 +3920,7 @@
           "repo": "nomadicmehul/CloudCaptain",
           "number": 361,
           "url": "https://github.com/nomadicmehul/CloudCaptain/pull/361",
-          "state": "OPEN",
+          "state": "MERGED",
           "title": "fix(content): update outdated exam facts, CLI commands, lessons and fork workflows (#342–#358)"
         }
       ]

@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--20%2005%3A16%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-89-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--21%2005%3A52%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-141-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-77-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -26,7 +26,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | 📝 Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 🗨️ Awaiting you | 💬 Response rate | ⏱️ Median first reply | 🏁 Median time to close | 📦 Projects |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **141** | **89** | **52** | **0** | **4** | **50%** | **5 h** | **6 d** | **29** |
+| **141** | **77** | **64** | **0** | **3** | **52%** | **5 h** | **6 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
 
@@ -36,7 +36,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 - **cdklabs/cdk-nag** [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… · [latest comment](https://github.com/cdklabs/cdk-nag/issues/2399#issuecomment-7862794997) from **cordis12** on 2026-12-19
 - **nomadicmehul/CloudCaptain** [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/350#issuecomment-7804053268) from **14aczapla** on 2026-12-17
-- **nomadicmehul/CloudCaptain** [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/351#issuecomment-7783115423) from **GuerinecheMI** on 2026-12-16
 - **nomadicmehul/CloudCaptain** [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/346#issuecomment-7748447546) from **akx-vishnu** on 2026-12-15
 
 ## 📦 By project
@@ -45,18 +44,18 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | Project | ⭐ | Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 💬 Answered | Last activity |
 |---|--:|--:|--:|--:|--:|--:|---|
-| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 13 | 4 | 0 | 17/17 | 2026-12-18 |
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
 | [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,137 | 8 | 7 | 1 | 0 | 1/8 | 2026-12-19 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
-| [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 33 | 5 | 5 | 0 | 0 | 0/5 | 2026-12-18 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
 | [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-18 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 3/4 | 2026-12-19 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,660 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 4 | 4 | 0 | 0 | 0/4 | 2026-12-18 |
+| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-21 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
+| [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 32 | 5 | 3 | 2 | 0 | 2/5 | 2026-12-21 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 97 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops) | 157 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
@@ -66,43 +65,18 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
 | [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,282 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,528 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,643 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,538 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,644 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,189 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,202 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
 | [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,130 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 547 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,872 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,875 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
 <sub>Most open issues first. Open a project to see each issue you raised there.</sub>
-
-<details>
-<summary>📦 <strong>nomadicmehul/CloudCaptain</strong> · 17 raised · 13 open</summary>
-
-| Status | Issue | 💬 | Opened | Updated | Labels |
-|---|---|--:|---|---|---|
-| 🔧 Fix in progress | [#358](https://github.com/nomadicmehul/CloudCaptain/issues/358) [Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks | 1 | 2026-12-16 | 2026-12-18 | — |
-| 🔧 Fix in progress | [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `good first issue` `outdated` |
-| 💬 Waiting on maintainers | [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `outdated` |
-| 🗨️ Awaiting you | [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see | 6 | 2026-12-15 | 2026-12-16 | `accessibility` `bug` `good first issue` |
-| 🗨️ Awaiting you | [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode | 2 | 2026-12-15 | 2026-12-17 | `accessibility` `bug` |
-| 🔧 Fix in progress | [#349](https://github.com/nomadicmehul/CloudCaptain/issues/349) [Outdated]: The GCP exam guide has the wrong price, domains and validity | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
-| 🔧 Fix in progress | [#348](https://github.com/nomadicmehul/CloudCaptain/issues/348) [Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
-| 🔧 Fix in progress | [#347](https://github.com/nomadicmehul/CloudCaptain/issues/347) [Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist | 2 | 2026-12-15 | 2026-12-18 | `content` `good first issue` `outdated` |
-| 🗨️ Awaiting you | [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work | 2 | 2026-12-15 | 2026-12-15 | `content` `good first issue` `outdated` |
-| 🔧 Fix in progress | [#345](https://github.com/nomadicmehul/CloudCaptain/issues/345) [Outdated]: CodeCommit is open to new customers again | 2 | 2026-12-15 | 2026-12-18 | `content` `good first issue` `outdated` |
-| 🔧 Fix in progress | [#344](https://github.com/nomadicmehul/CloudCaptain/issues/344) [Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02) | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
-| 🔧 Fix in progress | [#343](https://github.com/nomadicmehul/CloudCaptain/issues/343) [Outdated]: The Azure exam guide lists retired exams as current | 2 | 2026-12-15 | 2026-12-18 | `content` `outdated` |
-| 🔧 Fix in progress | [#342](https://github.com/nomadicmehul/CloudCaptain/issues/342) [Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+ | 2 | 2026-12-15 | 2026-12-18 | `bug` `curriculum` |
-| ✅ Resolved | [#59](https://github.com/nomadicmehul/CloudCaptain/issues/59) docs(cloud): Add deprecation notes for AWS CodeCommit and GCP Cloud Source Repositories | 2 | 2026-09-09 | 2026-09-17 | — |
-| ✅ Resolved | [#58](https://github.com/nomadicmehul/CloudCaptain/issues/58) docs: Remove trailing slashes on internal links in devops.md and careerPaths.json to matc… | 1 | 2026-09-09 | 2026-09-17 | — |
-| ✅ Resolved | [#57](https://github.com/nomadicmehul/CloudCaptain/issues/57) docs(sidebars): Fix duplicate nested category label 'CI/CD' &gt; 'CI/CD' in toolsSidebar | 3 | 2026-09-09 | 2026-09-13 | — |
-| ✅ Resolved | [#56](https://github.com/nomadicmehul/CloudCaptain/issues/56) docs: Fix orphaned Terraform CLI reference page (tools/terraform/commands.md) | 3 | 2026-09-09 | 2026-09-13 | — |
-
-</details>
 
 <details>
 <summary>📦 <strong>aws-samples/terraform-aws-multi-account-pipeline</strong> · 11 raised · 11 open</summary>
@@ -184,19 +158,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
-<summary>📦 <strong>awelist/awesome-cicd</strong> · 5 raised · 5 open</summary>
-
-| Status | Issue | 💬 | Opened | Updated | Labels |
-|---|---|--:|---|---|---|
-| ⏳ No response yet | [#54](https://github.com/awelist/awesome-cicd/issues/54) License badge text and target disagree (CC0 vs CC BY-SA) | 0 | 2026-12-18 | 2026-12-18 | — |
-| ⏳ No response yet | [#53](https://github.com/awelist/awesome-cicd/issues/53) "Courses" section has entries with no links | 0 | 2026-12-18 | 2026-12-18 | — |
-| ⏳ No response yet | [#52](https://github.com/awelist/awesome-cicd/issues/52) Dead and hijacked links (Learning Resources, Related Awesome Lists, header badge) | 0 | 2026-12-18 | 2026-12-18 | — |
-| ⏳ No response yet | [#51](https://github.com/awelist/awesome-cicd/issues/51) Scheduled link check never runs: `output` is set twice, so every weekly issue says "(No r… | 0 | 2026-12-18 | 2026-12-18 | — |
-| ⏳ No response yet | [#50](https://github.com/awelist/awesome-cicd/issues/50) Awesome List Lint fails on `main` (66 errors): README uses an en dash, the linter accepts… | 0 | 2026-12-18 | 2026-12-18 | — |
-
-</details>
-
-<details>
 <summary>📦 <strong>aws-actions/sustainability-scanner</strong> · 7 raised · 4 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
@@ -262,6 +223,31 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
+<summary>📦 <strong>nomadicmehul/CloudCaptain</strong> · 17 raised · 3 open</summary>
+
+| Status | Issue | 💬 | Opened | Updated | Labels |
+|---|---|--:|---|---|---|
+| 💬 Waiting on maintainers | [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `outdated` |
+| 🗨️ Awaiting you | [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode | 2 | 2026-12-15 | 2026-12-17 | `accessibility` `bug` |
+| 🗨️ Awaiting you | [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work | 2 | 2026-12-15 | 2026-12-15 | `content` `good first issue` `outdated` |
+| ✅ Resolved | [#358](https://github.com/nomadicmehul/CloudCaptain/issues/358) [Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks | 1 | 2026-12-16 | 2026-12-21 | — |
+| ✅ Resolved | [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default | 2 | 2026-12-15 | 2026-12-21 | `curriculum` `good first issue` `outdated` |
+| ✅ Resolved | [#351](https://github.com/nomadicmehul/CloudCaptain/issues/351) [Bug]: Keyboard focus stops on section markers that screen readers cannot see | 6 | 2026-12-15 | 2026-12-21 | `accessibility` `bug` `good first issue` |
+| ✅ Resolved | [#349](https://github.com/nomadicmehul/CloudCaptain/issues/349) [Outdated]: The GCP exam guide has the wrong price, domains and validity | 2 | 2026-12-15 | 2026-12-21 | `content` `outdated` |
+| ✅ Resolved | [#348](https://github.com/nomadicmehul/CloudCaptain/issues/348) [Outdated]: The Kubernetes exam page has wrong facts about CKS and KCNA | 2 | 2026-12-15 | 2026-12-21 | `content` `outdated` |
+| ✅ Resolved | [#347](https://github.com/nomadicmehul/CloudCaptain/issues/347) [Outdated]: Azure and GCP cheat sheets use commands and an image name that do not exist | 2 | 2026-12-15 | 2026-12-21 | `content` `good first issue` `outdated` |
+| ✅ Resolved | [#345](https://github.com/nomadicmehul/CloudCaptain/issues/345) [Outdated]: CodeCommit is open to new customers again | 2 | 2026-12-15 | 2026-12-21 | `content` `good first issue` `outdated` |
+| ✅ Resolved | [#344](https://github.com/nomadicmehul/CloudCaptain/issues/344) [Outdated]: The AWS pages still show retired exam versions (DVA-C02, SAP-C02, SOA-C02) | 2 | 2026-12-15 | 2026-12-21 | `content` `outdated` |
+| ✅ Resolved | [#343](https://github.com/nomadicmehul/CloudCaptain/issues/343) [Outdated]: The Azure exam guide lists retired exams as current | 2 | 2026-12-15 | 2026-12-21 | `content` `outdated` |
+| ✅ Resolved | [#342](https://github.com/nomadicmehul/CloudCaptain/issues/342) [Lesson Bug]: The admission-policy test fails on macOS and on Python 3.13+ | 2 | 2026-12-15 | 2026-12-21 | `bug` `curriculum` |
+| ✅ Resolved | [#59](https://github.com/nomadicmehul/CloudCaptain/issues/59) docs(cloud): Add deprecation notes for AWS CodeCommit and GCP Cloud Source Repositories | 2 | 2026-09-09 | 2026-09-17 | — |
+| ✅ Resolved | [#58](https://github.com/nomadicmehul/CloudCaptain/issues/58) docs: Remove trailing slashes on internal links in devops.md and careerPaths.json to matc… | 1 | 2026-09-09 | 2026-09-17 | — |
+| ✅ Resolved | [#57](https://github.com/nomadicmehul/CloudCaptain/issues/57) docs(sidebars): Fix duplicate nested category label 'CI/CD' &gt; 'CI/CD' in toolsSidebar | 3 | 2026-09-09 | 2026-09-13 | — |
+| ✅ Resolved | [#56](https://github.com/nomadicmehul/CloudCaptain/issues/56) docs: Fix orphaned Terraform CLI reference page (tools/terraform/commands.md) | 3 | 2026-09-09 | 2026-09-13 | — |
+
+</details>
+
+<details>
 <summary>📦 <strong>aws-samples/aws-cdk-examples</strong> · 7 raised · 3 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
@@ -273,6 +259,19 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ✅ Resolved | [#1345](https://github.com/aws-samples/aws-cdk-examples/issues/1345) Some pull requests pass CI without building any example | 3 | 2026-12-16 | 2026-12-18 | `wontfix` |
 | ✅ Resolved | [#1342](https://github.com/aws-samples/aws-cdk-examples/issues/1342) Examples use Lambda runtimes that can no longer be created (python3.6, python3.7, java8,… | 2 | 2026-12-16 | 2026-12-18 | — |
 | ✅ Resolved | [#1312](https://github.com/aws-samples/aws-cdk-examples/issues/1312) typescript/ec2-instance: deploys unreachable SSH with port 22 open to 0.0.0.0/0 | 2 | 2026-08-26 | 2026-12-18 | — |
+
+</details>
+
+<details>
+<summary>📦 <strong>awelist/awesome-cicd</strong> · 5 raised · 3 open</summary>
+
+| Status | Issue | 💬 | Opened | Updated | Labels |
+|---|---|--:|---|---|---|
+| ⏳ No response yet | [#53](https://github.com/awelist/awesome-cicd/issues/53) "Courses" section has entries with no links | 0 | 2026-12-18 | 2026-12-18 | — |
+| ⏳ No response yet | [#52](https://github.com/awelist/awesome-cicd/issues/52) Dead and hijacked links (Learning Resources, Related Awesome Lists, header badge) | 0 | 2026-12-18 | 2026-12-18 | — |
+| ⏳ No response yet | [#50](https://github.com/awelist/awesome-cicd/issues/50) Awesome List Lint fails on `main` (66 errors): README uses an en dash, the linter accepts… | 0 | 2026-12-18 | 2026-12-18 | — |
+| ✅ Resolved | [#54](https://github.com/awelist/awesome-cicd/issues/54) License badge text and target disagree (CC0 vs CC BY-SA) | 0 | 2026-12-18 | 2026-12-21 | — |
+| ✅ Resolved | [#51](https://github.com/awelist/awesome-cicd/issues/51) Scheduled link check never runs: `output` is set twice, so every weekly issue says "(No r… | 1 | 2026-12-18 | 2026-12-21 | — |
 
 </details>
 
