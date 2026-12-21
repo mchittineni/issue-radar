@@ -3,11 +3,11 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-21T05:52:18Z",
+  "changed_at": "2026-12-21T21:09:41Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
-      "stars": 97,
+      "stars": 98,
       "archived": false,
       "language": null
     },
@@ -73,7 +73,7 @@
     },
     "aws-solutions-library-samples/cloud-intelligence-dashboards-framework": {
       "url": "https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework",
-      "stars": 547,
+      "stars": 546,
       "archived": false,
       "language": "Python"
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43875,
+      "stars": 43877,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3282,
+      "stars": 3284,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50538,
+      "stars": 50543,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21130,
+      "stars": 21134,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374202,
+      "stars": 374233,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1535,11 +1535,13 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-18T10:19:23Z",
-      "updated_at": "2026-12-18T10:19:23Z",
+      "updated_at": "2026-12-21T18:29:11Z",
       "closed_at": null,
       "locked": false,
       "labels": [],
-      "assignees": [],
+      "assignees": [
+        "ericrose"
+      ],
       "reactions": 0,
       "comments": 0,
       "last_comment": null,
@@ -1556,6 +1558,86 @@
       "state_reason": null,
       "created_at": "2026-12-18T10:19:33Z",
       "updated_at": "2026-12-18T10:19:33Z",
+      "closed_at": null,
+      "locked": false,
+      "labels": [],
+      "assignees": [],
+      "reactions": 0,
+      "comments": 0,
+      "last_comment": null,
+      "first_response": null,
+      "linked_prs": []
+    },
+    {
+      "key": "aws-samples/aws-security-reference-architecture-examples#455",
+      "repo": "aws-samples/aws-security-reference-architecture-examples",
+      "number": 455,
+      "title": "[BUG] CloudFormation templates build AWS managed policy ARNs with the partition as the account",
+      "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/455",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-21T16:14:38Z",
+      "updated_at": "2026-12-21T16:14:38Z",
+      "closed_at": null,
+      "locked": false,
+      "labels": [],
+      "assignees": [],
+      "reactions": 0,
+      "comments": 0,
+      "last_comment": null,
+      "first_response": null,
+      "linked_prs": []
+    },
+    {
+      "key": "aws-samples/aws-security-reference-architecture-examples#456",
+      "repo": "aws-samples/aws-security-reference-architecture-examples",
+      "number": 456,
+      "title": "[BUG] config_management_account: `pResourceTypes` is a String but `RecordingGroup.ResourceTypes` needs a list",
+      "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/456",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-21T16:14:44Z",
+      "updated_at": "2026-12-21T16:14:44Z",
+      "closed_at": null,
+      "locked": false,
+      "labels": [],
+      "assignees": [],
+      "reactions": 0,
+      "comments": 0,
+      "last_comment": null,
+      "first_response": null,
+      "linked_prs": []
+    },
+    {
+      "key": "aws-samples/aws-security-reference-architecture-examples#457",
+      "repo": "aws-samples/aws-security-reference-architecture-examples",
+      "number": 457,
+      "title": "[BUG] Three CfCT manifests fail as shipped",
+      "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/457",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-21T16:14:49Z",
+      "updated_at": "2026-12-21T16:14:49Z",
+      "closed_at": null,
+      "locked": false,
+      "labels": [],
+      "assignees": [],
+      "reactions": 0,
+      "comments": 0,
+      "last_comment": null,
+      "first_response": null,
+      "linked_prs": []
+    },
+    {
+      "key": "aws-samples/aws-security-reference-architecture-examples#458",
+      "repo": "aws-samples/aws-security-reference-architecture-examples",
+      "number": 458,
+      "title": "[BUG] patch_mgmt_org: one missing maintenance window makes duplicates of the others",
+      "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/458",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-21T16:14:54Z",
+      "updated_at": "2026-12-21T16:14:54Z",
       "closed_at": null,
       "locked": false,
       "labels": [],

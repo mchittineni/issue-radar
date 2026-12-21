@@ -1,5 +1,60 @@
 [
   {
+    "at": "2026-12-21T21:09:41Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#448",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 448,
+    "title": "[BUG] inspector_org: Delete only processes the first 20 accounts, and enabling cannot finish for large organizations",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/448",
+    "kind": "assigned",
+    "emoji": "👤",
+    "detail": "Assigned to ericrose"
+  },
+  {
+    "at": "2026-12-21T21:09:41Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#455",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 455,
+    "title": "[BUG] CloudFormation templates build AWS managed policy ARNs with the partition as the account",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/455",
+    "kind": "new",
+    "emoji": "🆕",
+    "detail": "Now tracked"
+  },
+  {
+    "at": "2026-12-21T21:09:41Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#456",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 456,
+    "title": "[BUG] config_management_account: `pResourceTypes` is a String but `RecordingGroup.ResourceTypes` needs a list",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/456",
+    "kind": "new",
+    "emoji": "🆕",
+    "detail": "Now tracked"
+  },
+  {
+    "at": "2026-12-21T21:09:41Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#457",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 457,
+    "title": "[BUG] Three CfCT manifests fail as shipped",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/457",
+    "kind": "new",
+    "emoji": "🆕",
+    "detail": "Now tracked"
+  },
+  {
+    "at": "2026-12-21T21:09:41Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#458",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 458,
+    "title": "[BUG] patch_mgmt_org: one missing maintenance window makes duplicates of the others",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/458",
+    "kind": "new",
+    "emoji": "🆕",
+    "detail": "Now tracked"
+  },
+  {
     "at": "2026-12-21T05:52:18Z",
     "key": "awelist/awesome-cicd#51",
     "repo": "awelist/awesome-cicd",
