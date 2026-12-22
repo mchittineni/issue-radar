@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--21%2021%3A09%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-81-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--22%2019%3A27%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-80-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -26,7 +26,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | 📝 Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 🗨️ Awaiting you | 💬 Response rate | ⏱️ Median first reply | 🏁 Median time to close | 📦 Projects |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **145** | **81** | **64** | **0** | **3** | **51%** | **5 h** | **6 d** | **29** |
+| **145** | **80** | **65** | **0** | **5** | **53%** | **5 h** | **6 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
 
@@ -34,6 +34,8 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 <sub>Open issues whose latest comment is from someone else.</sub>
 
+- **aws-samples/aws-security-reference-architecture-examples** [#449](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449) [BUG] Lambda code builds STS endpoints and ARNs for the `aws` partition only, which break… · [latest comment](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449#issuecomment-7946405826) from **trinath-k** on 2026-12-22
+- **aws-samples/aws-security-reference-architecture-examples** [#447](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447) [BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calli… · [latest comment](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447#issuecomment-7945964799) from **trinath-k** on 2026-12-22
 - **cdklabs/cdk-nag** [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… · [latest comment](https://github.com/cdklabs/cdk-nag/issues/2399#issuecomment-7862794997) from **cordis12** on 2026-12-19
 - **nomadicmehul/CloudCaptain** [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/350#issuecomment-7804053268) from **14aczapla** on 2026-12-17
 - **nomadicmehul/CloudCaptain** [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work · [latest comment](https://github.com/nomadicmehul/CloudCaptain/issues/346#issuecomment-7748447546) from **akx-vishnu** on 2026-12-15
@@ -45,7 +47,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | Project | ⭐ | Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 💬 Answered | Last activity |
 |---|--:|--:|--:|--:|--:|--:|---|
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
-| [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 8 | 8 | 0 | 0 | 1/8 | 2026-12-21 |
+| [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 8 | 8 | 0 | 0 | 3/8 | 2026-12-22 |
 | [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,137 | 8 | 7 | 1 | 0 | 1/8 | 2026-12-19 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
@@ -61,18 +63,18 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops) | 157 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 63 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
-| [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) | 124 | 2 | 1 | 1 | 0 | 1/2 | 2026-09-09 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,284 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,283 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,564 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,644 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,584 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,643 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,283 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,136 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,373 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,134 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,884 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,887 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -106,9 +108,9 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#457](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/457) [BUG] Three CfCT manifests fail as shipped | 0 | 2026-12-21 | 2026-12-21 | — |
 | ⏳ No response yet | [#456](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/456) [BUG] config_management_account: `pResourceTypes` is a String but `RecordingGroup.Resourc… | 0 | 2026-12-21 | 2026-12-21 | — |
 | ⏳ No response yet | [#455](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/455) [BUG] CloudFormation templates build AWS managed policy ARNs with the partition as the ac… | 0 | 2026-12-21 | 2026-12-21 | — |
-| ⏳ No response yet | [#449](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449) [BUG] Lambda code builds STS endpoints and ARNs for the `aws` partition only, which break… | 0 | 2026-12-18 | 2026-12-18 | — |
+| 🗨️ Awaiting you | [#449](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449) [BUG] Lambda code builds STS endpoints and ARNs for the `aws` partition only, which break… | 1 | 2026-12-18 | 2026-12-22 | — |
 | 🏷️ Triaged | [#448](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/448) [BUG] inspector_org: Delete only processes the first 20 accounts, and enabling cannot fin… | 0 | 2026-12-18 | 2026-12-21 | — |
-| ⏳ No response yet | [#447](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447) [BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calli… | 0 | 2026-12-18 | 2026-12-18 | — |
+| 🗨️ Awaiting you | [#447](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447) [BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calli… | 1 | 2026-12-18 | 2026-12-22 | — |
 | ⏳ No response yet | [#446](https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/446) [BUG] Six solutions disable their service org-wide on every CloudFormation Delete, ignori… | 0 | 2026-12-18 | 2026-12-18 | — |
 
 </details>
@@ -335,16 +337,6 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
-<summary>📦 <strong>awslabs/sustainability-scanner</strong> · 2 raised · 1 open</summary>
-
-| Status | Issue | 💬 | Opened | Updated | Labels |
-|---|---|--:|---|---|---|
-| 💤 Stale | [#23](https://github.com/awslabs/sustainability-scanner/issues/23) feat(cli): Add failure threshold options, fix multi-template JSON output, and improve err… | 0 | 2026-09-09 | 2026-09-09 | — |
-| ✅ Resolved | [#21](https://github.com/awslabs/sustainability-scanner/issues/21) Update Docker Image | 0 | 2025-05-02 | 2025-08-07 | — |
-
-</details>
-
-<details>
 <summary>📦 <strong>aws-actions/aws-secretsmanager-get-secrets</strong> · 1 raised · 1 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
@@ -406,6 +398,16 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ✅ Resolved | [#24445](https://github.com/JonathanGin52/JonathanGin52/issues/24445) connect4\|drop\|red\|5 | 1 | 2026-10-26 | 2026-10-26 | `connect4` |
 | ✅ Resolved | [#24444](https://github.com/JonathanGin52/JonathanGin52/issues/24444) connect4\|drop\|red\|6 | 1 | 2026-10-26 | 2026-10-26 | `connect4` |
 | ✅ Resolved | [#24443](https://github.com/JonathanGin52/JonathanGin52/issues/24443) connect4\|drop\|red\|6 | 0 | 2026-10-26 | 2026-10-26 | `connect4` |
+
+</details>
+
+<details>
+<summary>📦 <strong>awslabs/sustainability-scanner</strong> · 2 raised · 0 open</summary>
+
+| Status | Issue | 💬 | Opened | Updated | Labels |
+|---|---|--:|---|---|---|
+| ✅ Resolved | [#23](https://github.com/awslabs/sustainability-scanner/issues/23) feat(cli): Add failure threshold options, fix multi-template JSON output, and improve err… | 1 | 2026-09-09 | 2026-12-22 | — |
+| ✅ Resolved | [#21](https://github.com/awslabs/sustainability-scanner/issues/21) Update Docker Image | 0 | 2025-05-02 | 2025-08-07 | — |
 
 </details>
 

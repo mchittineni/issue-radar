@@ -1,5 +1,71 @@
 [
   {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#447",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 447,
+    "title": "[BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calling ListDataLakes without delay",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from trinath-k"
+  },
+  {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#449",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 449,
+    "title": "[BUG] Lambda code builds STS endpoints and ARNs for the `aws` partition only, which breaks China and GovCloud",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from trinath-k"
+  },
+  {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "awslabs/sustainability-scanner#21",
+    "repo": "awslabs/sustainability-scanner",
+    "number": 21,
+    "title": "Update Docker Image",
+    "url": "https://github.com/awslabs/sustainability-scanner/issues/21",
+    "kind": "locked",
+    "emoji": "🔒",
+    "detail": "Conversation locked"
+  },
+  {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "awslabs/sustainability-scanner#23",
+    "repo": "awslabs/sustainability-scanner",
+    "number": 23,
+    "title": "feat(cli): Add failure threshold options, fix multi-template JSON output, and improve error handling",
+    "url": "https://github.com/awslabs/sustainability-scanner/issues/23",
+    "kind": "closed",
+    "emoji": "✅",
+    "detail": "Closed as completed"
+  },
+  {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "awslabs/sustainability-scanner#23",
+    "repo": "awslabs/sustainability-scanner",
+    "number": 23,
+    "title": "feat(cli): Add failure threshold options, fix multi-template JSON output, and improve error handling",
+    "url": "https://github.com/awslabs/sustainability-scanner/issues/23",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from benoitdechateauvieux"
+  },
+  {
+    "at": "2026-12-22T19:27:43Z",
+    "key": "awslabs/sustainability-scanner#23",
+    "repo": "awslabs/sustainability-scanner",
+    "number": 23,
+    "title": "feat(cli): Add failure threshold options, fix multi-template JSON output, and improve error handling",
+    "url": "https://github.com/awslabs/sustainability-scanner/issues/23",
+    "kind": "locked",
+    "emoji": "🔒",
+    "detail": "Conversation locked"
+  },
+  {
     "at": "2026-12-21T21:09:41Z",
     "key": "aws-samples/aws-security-reference-architecture-examples#448",
     "repo": "aws-samples/aws-security-reference-architecture-examples",

@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-21T21:09:41Z",
+  "changed_at": "2026-12-22T19:27:43Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -31,19 +31,19 @@
     },
     "aws-actions/vulnerability-scan-github-action-for-amazon-inspector": {
       "url": "https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector",
-      "stars": 62,
+      "stars": 63,
       "archived": false,
       "language": "Python"
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2644,
+      "stars": 2643,
       "archived": false,
       "language": "Python"
     },
     "aws-cloudformation/cloudformation-guard": {
       "url": "https://github.com/aws-cloudformation/cloudformation-guard",
-      "stars": 1397,
+      "stars": 1396,
       "archived": false,
       "language": "Rust"
     },
@@ -80,7 +80,7 @@
     "awslabs/sustainability-scanner": {
       "url": "https://github.com/awslabs/sustainability-scanner",
       "stars": 124,
-      "archived": false,
+      "archived": true,
       "language": "Python"
     },
     "cdklabs/cdk-nag": {
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43877,
+      "stars": 43887,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3284,
+      "stars": 3283,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50543,
+      "stars": 50584,
       "archived": false,
       "language": "Go"
     },
@@ -169,7 +169,7 @@
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374233,
+      "stars": 374373,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1515,15 +1515,23 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-18T10:19:14Z",
-      "updated_at": "2026-12-18T10:19:14Z",
+      "updated_at": "2026-12-22T09:48:04Z",
       "closed_at": null,
       "locked": false,
       "labels": [],
       "assignees": [],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "trinath-k",
+        "bot": false,
+        "at": "2026-12-22T09:48:04Z",
+        "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447#issuecomment-7945964799"
+      },
+      "first_response": {
+        "author": "trinath-k",
+        "at": "2026-12-22T09:48:04Z"
+      },
       "linked_prs": []
     },
     {
@@ -1557,15 +1565,23 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-18T10:19:33Z",
-      "updated_at": "2026-12-18T10:19:33Z",
+      "updated_at": "2026-12-22T10:02:41Z",
       "closed_at": null,
       "locked": false,
       "labels": [],
       "assignees": [],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "trinath-k",
+        "bot": false,
+        "at": "2026-12-22T10:02:41Z",
+        "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449#issuecomment-7946405826"
+      },
+      "first_response": {
+        "author": "trinath-k",
+        "at": "2026-12-22T10:02:41Z"
+      },
       "linked_prs": []
     },
     {
@@ -1907,7 +1923,7 @@
       "created_at": "2025-05-02T15:35:35Z",
       "updated_at": "2025-08-07T15:46:34Z",
       "closed_at": "2025-08-07T15:46:34Z",
-      "locked": false,
+      "locked": true,
       "labels": [],
       "assignees": [],
       "reactions": 0,
@@ -1922,18 +1938,26 @@
       "number": 23,
       "title": "feat(cli): Add failure threshold options, fix multi-template JSON output, and improve error handling",
       "url": "https://github.com/awslabs/sustainability-scanner/issues/23",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-09-09T13:12:23Z",
-      "updated_at": "2026-09-09T13:12:23Z",
-      "closed_at": null,
-      "locked": false,
+      "updated_at": "2026-12-22T17:16:34Z",
+      "closed_at": "2026-12-22T17:16:34Z",
+      "locked": true,
       "labels": [],
       "assignees": [],
       "reactions": 1,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "benoitdechateauvieux",
+        "bot": false,
+        "at": "2026-12-22T17:16:34Z",
+        "url": "https://github.com/awslabs/sustainability-scanner/issues/23#issuecomment-7960414134"
+      },
+      "first_response": {
+        "author": "benoitdechateauvieux",
+        "at": "2026-12-22T17:16:34Z"
+      },
       "linked_prs": []
     },
     {
