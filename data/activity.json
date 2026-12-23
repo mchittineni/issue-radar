@@ -1,5 +1,38 @@
 [
   {
+    "at": "2026-12-23T06:13:50Z",
+    "key": "aws-samples/aws-incident-response-playbooks#23",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 23,
+    "title": "License files contradict the README",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/23",
+    "kind": "closed",
+    "emoji": "✅",
+    "detail": "Closed as completed"
+  },
+  {
+    "at": "2026-12-23T06:13:50Z",
+    "key": "aws-samples/aws-incident-response-playbooks#23",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 23,
+    "title": "License files contradict the README",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/23",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from phillisf"
+  },
+  {
+    "at": "2026-12-23T06:13:50Z",
+    "key": "aws-samples/aws-incident-response-playbooks#23",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 23,
+    "title": "License files contradict the README",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/23",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request aws-samples/aws-incident-response-playbooks#29"
+  },
+  {
     "at": "2026-12-22T19:27:43Z",
     "key": "aws-samples/aws-security-reference-architecture-examples#447",
     "repo": "aws-samples/aws-security-reference-architecture-examples",

@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-22T19:27:43Z",
+  "changed_at": "2026-12-23T06:13:50Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43887,
+      "stars": 43893,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3283,
+      "stars": 3284,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50584,
+      "stars": 50597,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21134,
+      "stars": 21133,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374373,
+      "stars": 374408,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1432,19 +1432,35 @@
       "number": 23,
       "title": "License files contradict the README",
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/23",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T00:41:48Z",
-      "updated_at": "2026-12-18T00:41:48Z",
-      "closed_at": null,
+      "updated_at": "2026-12-23T02:30:20Z",
+      "closed_at": "2026-12-23T02:30:20Z",
       "locked": false,
       "labels": [],
       "assignees": [],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
-      "linked_prs": []
+      "comments": 1,
+      "last_comment": {
+        "author": "phillisf",
+        "bot": false,
+        "at": "2026-12-23T02:21:30Z",
+        "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/23#issuecomment-7976261579"
+      },
+      "first_response": {
+        "author": "phillisf",
+        "at": "2026-12-23T02:21:30Z"
+      },
+      "linked_prs": [
+        {
+          "repo": "aws-samples/aws-incident-response-playbooks",
+          "number": 29,
+          "url": "https://github.com/aws-samples/aws-incident-response-playbooks/pull/29",
+          "state": "MERGED",
+          "title": "fix(license): restore dual CC BY-SA 4.0 / MIT-0 licence files"
+        }
+      ]
     },
     {
       "key": "aws-samples/aws-incident-response-playbooks#24",
