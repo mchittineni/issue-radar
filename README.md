@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--23%2006%3A13%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-79-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--23%2019%3A07%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-78-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -26,7 +26,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | 📝 Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 🗨️ Awaiting you | 💬 Response rate | ⏱️ Median first reply | 🏁 Median time to close | 📦 Projects |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **145** | **79** | **66** | **0** | **5** | **54%** | **5 h** | **6 d** | **29** |
+| **145** | **78** | **67** | **0** | **5** | **55%** | **5 h** | **6 d** | **29** |
 
 <sub>Response rate counts an issue as answered once a person other than you replies, it is assigned, a pull request is linked, or it is closed.</sub>
 
@@ -50,31 +50,31 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 8 | 8 | 0 | 0 | 3/8 | 2026-12-22 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
-| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,137 | 8 | 6 | 2 | 0 | 2/8 | 2026-12-23 |
+| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,138 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
 | [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,396 | 6 | 4 | 2 | 0 | 2/6 | 2026-12-18 |
-| [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 3/4 | 2026-12-19 |
+| [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 4/4 | 2026-12-19 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,660 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
-| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 321 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-21 |
+| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 322 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-21 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,667 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 32 | 5 | 3 | 2 | 0 | 2/5 | 2026-12-21 |
-| [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 98 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
+| [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 101 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops) | 157 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 63 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,284 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,286 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,597 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,606 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,643 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,408 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,451 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
 | [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,133 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,893 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,892 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -160,7 +160,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 </details>
 
 <details>
-<summary>📦 <strong>aws-samples/aws-incident-response-playbooks</strong> · 8 raised · 6 open</summary>
+<summary>📦 <strong>aws-samples/aws-incident-response-playbooks</strong> · 8 raised · 5 open</summary>
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
@@ -169,8 +169,8 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | ⏳ No response yet | [#22](https://github.com/aws-samples/aws-incident-response-playbooks/issues/22) Athena queries scan the whole CloudTrail table | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#21](https://github.com/aws-samples/aws-incident-response-playbooks/issues/21) Athena queries that fail or use the wrong columns | 0 | 2026-12-18 | 2026-12-18 | — |
 | ⏳ No response yet | [#20](https://github.com/aws-samples/aws-incident-response-playbooks/issues/20) Two AWS CLI commands fail argument parsing | 0 | 2026-12-18 | 2026-12-18 | — |
-| ⏳ No response yet | [#19](https://github.com/aws-samples/aws-incident-response-playbooks/issues/19) The Validate Playbooks workflow has failed on every run since June | 0 | 2026-12-18 | 2026-12-18 | — |
 | ✅ Resolved | [#23](https://github.com/aws-samples/aws-incident-response-playbooks/issues/23) License files contradict the README | 1 | 2026-12-18 | 2026-12-23 | — |
+| ✅ Resolved | [#19](https://github.com/aws-samples/aws-incident-response-playbooks/issues/19) The Validate Playbooks workflow has failed on every run since June | 0 | 2026-12-18 | 2026-12-23 | — |
 | ✅ Resolved | [#18](https://github.com/aws-samples/aws-incident-response-playbooks/issues/18) Credential compromise: temporary credentials created from the stolen key stay valid after… | 3 | 2026-12-18 | 2026-12-19 | — |
 
 </details>
@@ -209,7 +209,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
-| ⏳ No response yet | [#2402](https://github.com/cdklabs/cdk-nag/issues/2402) doc: developer docs still describe v2 APIs | 0 | 2026-12-16 | 2026-12-16 | — |
+| 🔧 Fix in progress | [#2402](https://github.com/cdklabs/cdk-nag/issues/2402) doc: developer docs still describe v2 APIs | 0 | 2026-12-16 | 2026-12-16 | — |
 | 🔧 Fix in progress | [#2401](https://github.com/cdklabs/cdk-nag/issues/2401) bug: `S3DefaultEncryptionKMS` reports DSSE-KMS buckets as non-compliant | 0 | 2026-12-16 | 2026-12-16 | — |
 | 🔧 Fix in progress | [#2400](https://github.com/cdklabs/cdk-nag/issues/2400) bug: `EC2RestrictedCommonPorts` misses IPv6 and protocol `6`, and flags private sources | 0 | 2026-12-16 | 2026-12-16 | — |
 | 🗨️ Awaiting you | [#2399](https://github.com/cdklabs/cdk-nag/issues/2399) bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or t… | 1 | 2026-12-16 | 2026-12-19 | — |

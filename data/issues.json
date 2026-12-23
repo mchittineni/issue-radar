@@ -3,11 +3,11 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-23T06:13:50Z",
+  "changed_at": "2026-12-23T19:07:29Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
-      "stars": 98,
+      "stars": 101,
       "archived": false,
       "language": null
     },
@@ -55,7 +55,7 @@
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1137,
+      "stars": 1138,
       "archived": false,
       "language": null
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43893,
+      "stars": 43892,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3284,
+      "stars": 3286,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50597,
+      "stars": 50606,
       "archived": false,
       "language": "Go"
     },
@@ -169,13 +169,13 @@
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374408,
+      "stars": 374451,
       "archived": false,
       "language": "TypeScript"
     },
     "nomadicmehul/CloudCaptain": {
       "url": "https://github.com/nomadicmehul/CloudCaptain",
-      "stars": 321,
+      "stars": 322,
       "archived": false,
       "language": "Python"
     }
@@ -1352,11 +1352,11 @@
       "number": 19,
       "title": "The Validate Playbooks workflow has failed on every run since June",
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/19",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T00:41:12Z",
-      "updated_at": "2026-12-18T00:41:12Z",
-      "closed_at": null,
+      "updated_at": "2026-12-23T08:10:01Z",
+      "closed_at": "2026-12-23T08:10:01Z",
       "locked": false,
       "labels": [],
       "assignees": [],
@@ -1364,7 +1364,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "aws-samples/aws-incident-response-playbooks",
+          "number": 31,
+          "url": "https://github.com/aws-samples/aws-incident-response-playbooks/pull/31",
+          "state": "MERGED",
+          "title": "fix(ci): make Validate Playbooks pass and update actions"
+        }
+      ]
     },
     {
       "key": "aws-samples/aws-incident-response-playbooks#20",
@@ -2078,7 +2086,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "cdklabs/cdk-nag",
+          "number": 2411,
+          "url": "https://github.com/cdklabs/cdk-nag/pull/2411",
+          "state": "OPEN",
+          "title": "chore(docs): update developer docs for v3"
+        }
+      ]
     },
     {
       "key": "curl/curl#11475",

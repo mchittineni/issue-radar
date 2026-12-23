@@ -1,5 +1,38 @@
 [
   {
+    "at": "2026-12-23T19:07:29Z",
+    "key": "aws-samples/aws-incident-response-playbooks#19",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 19,
+    "title": "The Validate Playbooks workflow has failed on every run since June",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/19",
+    "kind": "closed",
+    "emoji": "✅",
+    "detail": "Closed as completed"
+  },
+  {
+    "at": "2026-12-23T19:07:29Z",
+    "key": "aws-samples/aws-incident-response-playbooks#19",
+    "repo": "aws-samples/aws-incident-response-playbooks",
+    "number": 19,
+    "title": "The Validate Playbooks workflow has failed on every run since June",
+    "url": "https://github.com/aws-samples/aws-incident-response-playbooks/issues/19",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request aws-samples/aws-incident-response-playbooks#31"
+  },
+  {
+    "at": "2026-12-23T19:07:29Z",
+    "key": "cdklabs/cdk-nag#2402",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2402,
+    "title": "doc: developer docs still describe v2 APIs",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2402",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request cdklabs/cdk-nag#2411"
+  },
+  {
     "at": "2026-12-23T06:13:50Z",
     "key": "aws-samples/aws-incident-response-playbooks#23",
     "repo": "aws-samples/aws-incident-response-playbooks",
