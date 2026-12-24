@@ -3,11 +3,11 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-23T19:07:29Z",
+  "changed_at": "2026-12-24T18:54:55Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
-      "stars": 101,
+      "stars": 104,
       "archived": false,
       "language": null
     },
@@ -43,7 +43,7 @@
     },
     "aws-cloudformation/cloudformation-guard": {
       "url": "https://github.com/aws-cloudformation/cloudformation-guard",
-      "stars": 1396,
+      "stars": 1397,
       "archived": false,
       "language": "Rust"
     },
@@ -55,7 +55,7 @@
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1138,
+      "stars": 1139,
       "archived": false,
       "language": null
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43892,
+      "stars": 43872,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3286,
+      "stars": 3288,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50606,
+      "stars": 50604,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21133,
+      "stars": 21142,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374451,
+      "stars": 374512,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1617,15 +1617,23 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-21T16:14:38Z",
-      "updated_at": "2026-12-21T16:14:38Z",
+      "updated_at": "2026-12-24T13:16:17Z",
       "closed_at": null,
       "locked": false,
       "labels": [],
       "assignees": [],
       "reactions": 0,
-      "comments": 0,
-      "last_comment": null,
-      "first_response": null,
+      "comments": 1,
+      "last_comment": {
+        "author": "sharansutrapu",
+        "bot": false,
+        "at": "2026-12-24T13:16:17Z",
+        "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/455#issuecomment-8034146550"
+      },
+      "first_response": {
+        "author": "sharansutrapu",
+        "at": "2026-12-24T13:16:17Z"
+      },
       "linked_prs": []
     },
     {
@@ -2010,7 +2018,15 @@
         "author": "cordis12",
         "at": "2026-12-19T07:02:44Z"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "cdklabs/cdk-nag",
+          "number": 2413,
+          "url": "https://github.com/cdklabs/cdk-nag/pull/2413",
+          "state": "OPEN",
+          "title": "fix(rules): match ec2 launch templates by id when they have no name"
+        }
+      ]
     },
     {
       "key": "cdklabs/cdk-nag#2400",

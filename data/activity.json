@@ -1,5 +1,27 @@
 [
   {
+    "at": "2026-12-24T18:54:55Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#455",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 455,
+    "title": "[BUG] CloudFormation templates build AWS managed policy ARNs with the partition as the account",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/455",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from sharansutrapu"
+  },
+  {
+    "at": "2026-12-24T18:54:55Z",
+    "key": "cdklabs/cdk-nag#2399",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2399,
+    "title": "bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or throw",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2399",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request cdklabs/cdk-nag#2413"
+  },
+  {
     "at": "2026-12-23T19:07:29Z",
     "key": "aws-samples/aws-incident-response-playbooks#19",
     "repo": "aws-samples/aws-incident-response-playbooks",
