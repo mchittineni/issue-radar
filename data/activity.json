@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-25T06:23:49Z",
+    "key": "aws-cloudformation/cloudformation-guard#796",
+    "repo": "aws-cloudformation/cloudformation-guard",
+    "number": 796,
+    "title": "[BUG] Action output `report` is documented but never set",
+    "url": "https://github.com/aws-cloudformation/cloudformation-guard/issues/796",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from kamara1994"
+  },
+  {
     "at": "2026-12-24T18:54:55Z",
     "key": "aws-samples/aws-security-reference-architecture-examples#455",
     "repo": "aws-samples/aws-security-reference-architecture-examples",
