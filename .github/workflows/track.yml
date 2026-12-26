@@ -2,7 +2,7 @@ name: Track Issues
 
 on:
   schedule:
-    - cron: "17 */12 * * *" # every 12 hours, off the top of the hour
+    - cron: "0 3 * * *" # once a day at 03:00 UTC
   workflow_dispatch:
 
 permissions:

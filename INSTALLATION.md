@@ -16,7 +16,7 @@ to check something by hand. Both use the same command, `python -m issue_radar`.
 3. Delete `data/issues.json` and `data/activity.json` so the first run starts a fresh baseline.
 4. Open the **Actions** tab, enable workflows, and run **Track Issues** once by hand.
 
-The workflow then runs every 12 hours and commits only when one of your issues changed.
+The workflow then runs once a day at 03:00 UTC and commits only when one of your issues changed.
 
 ## Configuration
 
