@@ -1,5 +1,82 @@
 [
   {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "aws-cloudformation/cloudformation-guard#796",
+    "repo": "aws-cloudformation/cloudformation-guard",
+    "number": 796,
+    "title": "[BUG] Action output `report` is documented but never set",
+    "url": "https://github.com/aws-cloudformation/cloudformation-guard/issues/796",
+    "kind": "comment",
+    "emoji": "💬",
+    "detail": "1 new comment, latest from you"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#447",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 447,
+    "title": "[BUG] security_lake_org: data lake status checks can loop until the Lambda timeout, calling ListDataLakes without delay",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/447",
+    "kind": "comment",
+    "emoji": "💬",
+    "detail": "1 new comment, latest from you"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#449",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 449,
+    "title": "[BUG] Lambda code builds STS endpoints and ARNs for the `aws` partition only, which breaks China and GovCloud",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/449",
+    "kind": "comment",
+    "emoji": "💬",
+    "detail": "1 new comment, latest from you"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "aws-samples/aws-security-reference-architecture-examples#457",
+    "repo": "aws-samples/aws-security-reference-architecture-examples",
+    "number": 457,
+    "title": "[BUG] Three CfCT manifests fail as shipped",
+    "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples/issues/457",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "1 new comment, latest from sharansutrapu"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "cdklabs/cdk-nag#2399",
+    "repo": "cdklabs/cdk-nag",
+    "number": 2399,
+    "title": "bug: `EC2EBSVolumeEncrypted` and `EC2IMDSv2Enabled` check the wrong launch template, or throw",
+    "url": "https://github.com/cdklabs/cdk-nag/issues/2399",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "2 new comments, latest from cordis12"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "nomadicmehul/CloudCaptain#346",
+    "repo": "nomadicmehul/CloudCaptain",
+    "number": 346,
+    "title": "[Outdated]: Four kubectl commands in the Kubernetes docs do not work",
+    "url": "https://github.com/nomadicmehul/CloudCaptain/issues/346",
+    "kind": "reply",
+    "emoji": "🗨️",
+    "detail": "2 new comments, latest from akx-vishnu"
+  },
+  {
+    "at": "2026-12-27T09:57:26Z",
+    "key": "nomadicmehul/CloudCaptain#350",
+    "repo": "nomadicmehul/CloudCaptain",
+    "number": 350,
+    "title": "[Bug]: Links, buttons and labels have too little contrast, mostly in light mode",
+    "url": "https://github.com/nomadicmehul/CloudCaptain/issues/350",
+    "kind": "comment",
+    "emoji": "💬",
+    "detail": "1 new comment, latest from you"
+  },
+  {
     "at": "2026-12-25T06:23:49Z",
     "key": "aws-cloudformation/cloudformation-guard#796",
     "repo": "aws-cloudformation/cloudformation-guard",
