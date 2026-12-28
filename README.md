@@ -51,9 +51,9 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
 | [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,141 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
-| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,397 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
+| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,398 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 4/4 | 2026-12-26 |
-| [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,660 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
+| [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,662 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 322 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-26 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,669 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 32 | 5 | 3 | 2 | 0 | 2/5 | 2026-12-21 |
@@ -63,17 +63,17 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 63 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,288 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
-| [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 100 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,645 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,292 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 101 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,662 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,635 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,149 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
-| [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,706 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,157 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,469 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,892 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,908 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
