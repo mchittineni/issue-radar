@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--27%2009%3A57%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-78-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--29%2010%3A38%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-78-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -49,14 +49,14 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,177 | 8 | 8 | 0 | 0 | 5/8 | 2026-12-26 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
-| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,141 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
+| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,142 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
 | [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
-| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,398 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
+| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,399 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 4/4 | 2026-12-26 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,662 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 322 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-26 |
-| [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,669 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
-| [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 32 | 5 | 3 | 2 | 0 | 2/5 | 2026-12-21 |
+| [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,670 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
+| [awelist/awesome-cicd](https://github.com/awelist/awesome-cicd) | 33 | 5 | 3 | 2 | 0 | 2/5 | 2026-12-21 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 107 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops) | 157 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
@@ -65,15 +65,15 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
 | [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,292 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 101 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,662 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,673 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,706 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,157 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
-| [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,469 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,755 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,159 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,908 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,917 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -196,7 +196,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 |---|---|--:|---|---|---|
 | ⏳ No response yet | [#798](https://github.com/aws-cloudformation/cloudformation-guard/issues/798) [Enhancement] Move the action to node24 and fetch only the commit it needs | 0 | 2026-12-16 | 2026-12-16 | — |
 | ⏳ No response yet | [#797](https://github.com/aws-cloudformation/cloudformation-guard/issues/797) [BUG] pre-commit hook never upgrades Guard, and fails on paths with spaces | 0 | 2026-12-16 | 2026-12-16 | — |
-| 💬 Waiting on maintainers | [#796](https://github.com/aws-cloudformation/cloudformation-guard/issues/796) [BUG] Action output `report` is documented but never set | 2 | 2026-12-16 | 2026-12-26 | — |
+| 🔧 Fix in progress | [#796](https://github.com/aws-cloudformation/cloudformation-guard/issues/796) [BUG] Action output `report` is documented but never set | 2 | 2026-12-16 | 2026-12-26 | — |
 | ⏳ No response yet | [#795](https://github.com/aws-cloudformation/cloudformation-guard/issues/795) [BUG] GitHub Action on `main` crashes on load: `dist/index.js` and `dist/guard_bg.wasm` a… | 0 | 2026-12-16 | 2026-12-16 | — |
 | ✅ Resolved | [#744](https://github.com/aws-cloudformation/cloudformation-guard/issues/744) [BUG] Capitalized YAML booleans ('True', 'TRUE', 'Yes', etc.) are parsed as strings, caus… | 1 | 2026-09-09 | 2026-12-18 | — |
 | ✅ Resolved | [#743](https://github.com/aws-cloudformation/cloudformation-guard/issues/743) [Enhancement] Support YAML anchors and aliases (*anchor / &anchor) | 1 | 2026-09-09 | 2026-12-18 | — |

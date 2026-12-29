@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-27T09:57:26Z",
+  "changed_at": "2026-12-29T10:38:08Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -13,7 +13,7 @@
     },
     "awelist/awesome-cicd": {
       "url": "https://github.com/awelist/awesome-cicd",
-      "stars": 32,
+      "stars": 33,
       "archived": false,
       "language": "Python"
     },
@@ -43,19 +43,19 @@
     },
     "aws-cloudformation/cloudformation-guard": {
       "url": "https://github.com/aws-cloudformation/cloudformation-guard",
-      "stars": 1397,
+      "stars": 1399,
       "archived": false,
       "language": "Rust"
     },
     "aws-samples/aws-cdk-examples": {
       "url": "https://github.com/aws-samples/aws-cdk-examples",
-      "stars": 5669,
+      "stars": 5670,
       "archived": false,
       "language": "TypeScript"
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1141,
+      "stars": 1142,
       "archived": false,
       "language": null
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43892,
+      "stars": 43917,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3288,
+      "stars": 3292,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,13 +133,13 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50645,
+      "stars": 50673,
       "archived": false,
       "language": "Go"
     },
     "hashicorp/web-unified-docs": {
       "url": "https://github.com/hashicorp/web-unified-docs",
-      "stars": 100,
+      "stars": 101,
       "archived": false,
       "language": "MDX"
     },
@@ -157,19 +157,19 @@
     },
     "Lets-DevOps/awesome-learning": {
       "url": "https://github.com/Lets-DevOps/awesome-learning",
-      "stars": 1660,
+      "stars": 1662,
       "archived": false,
       "language": null
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21149,
+      "stars": 21159,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374635,
+      "stars": 374755,
       "archived": false,
       "language": "TypeScript"
     },
@@ -1083,7 +1083,15 @@
         "author": "kamara1994",
         "at": "2026-12-25T05:10:55Z"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "aws-cloudformation/cloudformation-guard",
+          "number": 805,
+          "url": "https://github.com/aws-cloudformation/cloudformation-guard/pull/805",
+          "state": "OPEN",
+          "title": "fix(action): emit the documented report output"
+        }
+      ]
     },
     {
       "key": "aws-cloudformation/cloudformation-guard#797",

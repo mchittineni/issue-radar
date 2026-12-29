@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-29T10:38:08Z",
+    "key": "aws-cloudformation/cloudformation-guard#796",
+    "repo": "aws-cloudformation/cloudformation-guard",
+    "number": 796,
+    "title": "[BUG] Action output `report` is documented but never set",
+    "url": "https://github.com/aws-cloudformation/cloudformation-guard/issues/796",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request aws-cloudformation/cloudformation-guard#805"
+  },
+  {
     "at": "2026-12-27T09:57:26Z",
     "key": "aws-cloudformation/cloudformation-guard#796",
     "repo": "aws-cloudformation/cloudformation-guard",
