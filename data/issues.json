@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-29T10:38:08Z",
+  "changed_at": "2026-12-30T10:27:04Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -25,7 +25,7 @@
     },
     "aws-actions/sustainability-scanner": {
       "url": "https://github.com/aws-actions/sustainability-scanner",
-      "stars": 26,
+      "stars": 27,
       "archived": false,
       "language": "Python"
     },
@@ -37,13 +37,13 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2645,
+      "stars": 2646,
       "archived": false,
       "language": "Python"
     },
     "aws-cloudformation/cloudformation-guard": {
       "url": "https://github.com/aws-cloudformation/cloudformation-guard",
-      "stars": 1399,
+      "stars": 1400,
       "archived": false,
       "language": "Rust"
     },
@@ -55,13 +55,13 @@
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1142,
+      "stars": 1143,
       "archived": false,
       "language": null
     },
     "aws-samples/aws-security-reference-architecture-examples": {
       "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples",
-      "stars": 1177,
+      "stars": 1178,
       "archived": false,
       "language": "Python"
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43917,
+      "stars": 43938,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3292,
+      "stars": 3291,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50673,
+      "stars": 50679,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21159,
+      "stars": 21166,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374755,
+      "stars": 374794,
       "archived": false,
       "language": "TypeScript"
     },
@@ -3948,7 +3948,15 @@
         "author": "nomadicmehul",
         "at": "2026-12-15T19:55:37Z"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "nomadicmehul/CloudCaptain",
+          "number": 368,
+          "url": "https://github.com/nomadicmehul/CloudCaptain/pull/368",
+          "state": "OPEN",
+          "title": "Fix: Raise text contrast to WCAG AA in light and dark mode"
+        }
+      ]
     },
     {
       "key": "nomadicmehul/CloudCaptain#351",

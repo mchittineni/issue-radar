@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-30T10:27:04Z",
+    "key": "nomadicmehul/CloudCaptain#350",
+    "repo": "nomadicmehul/CloudCaptain",
+    "number": 350,
+    "title": "[Bug]: Links, buttons and labels have too little contrast, mostly in light mode",
+    "url": "https://github.com/nomadicmehul/CloudCaptain/issues/350",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request nomadicmehul/CloudCaptain#368"
+  },
+  {
     "at": "2026-12-29T10:38:08Z",
     "key": "aws-cloudformation/cloudformation-guard#796",
     "repo": "aws-cloudformation/cloudformation-guard",

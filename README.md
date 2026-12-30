@@ -6,7 +6,7 @@
 
 Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Actions. 🤖
 
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--29%2010%3A38%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-78-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
+![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square) <!-- START_ISSUE_RADAR_BADGES -->![Last change](https://img.shields.io/badge/Last%20change-2026--12--30%2010%3A27%20UTC-blue?style=flat-square) ![Issues raised](https://img.shields.io/badge/Issues%20raised-145-6f42c1?style=flat-square) ![Open](https://img.shields.io/badge/Open-78-2ea44f?style=flat-square) ![Projects](https://img.shields.io/badge/Projects-29-f1c40f?style=flat-square)<!-- END_ISSUE_RADAR_BADGES -->
 [![CI](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml/badge.svg)](https://github.com/mchittineni/issue-radar/actions/workflows/pr-check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -46,12 +46,12 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | Project | ⭐ | Raised | 🟢 Open | ✅ Resolved | 🚫 Not planned | 💬 Answered | Last activity |
 |---|--:|--:|--:|--:|--:|--:|---|
 | [aws-samples/terraform-aws-multi-account-pipeline](https://github.com/aws-samples/terraform-aws-multi-account-pipeline) | 26 | 11 | 11 | 0 | 0 | 0/11 | 2026-12-18 |
-| [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,177 | 8 | 8 | 0 | 0 | 5/8 | 2026-12-26 |
+| [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples) | 1,178 | 8 | 8 | 0 | 0 | 5/8 | 2026-12-26 |
 | [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) | 16 | 18 | 6 | 12 | 0 | 12/18 | 2026-12-16 |
 | [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) | 23 | 10 | 6 | 4 | 0 | 4/10 | 2026-12-16 |
-| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,142 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
-| [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 26 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
-| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,399 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
+| [aws-samples/aws-incident-response-playbooks](https://github.com/aws-samples/aws-incident-response-playbooks) | 1,143 | 8 | 5 | 3 | 0 | 3/8 | 2026-12-23 |
+| [aws-actions/sustainability-scanner](https://github.com/aws-actions/sustainability-scanner) | 27 | 7 | 4 | 3 | 0 | 3/7 | 2026-12-18 |
+| [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,400 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 4/4 | 2026-12-26 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,662 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 322 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-26 |
@@ -63,17 +63,17 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 63 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,292 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,291 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 101 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,673 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,645 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,679 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,646 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,755 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,159 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,794 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,166 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,917 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,938 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
@@ -233,7 +233,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | Status | Issue | 💬 | Opened | Updated | Labels |
 |---|---|--:|---|---|---|
 | 💬 Waiting on maintainers | [#352](https://github.com/nomadicmehul/CloudCaptain/issues/352) [Outdated]: The MCP lessons teach a handshake that the current MCP version removed | 2 | 2026-12-15 | 2026-12-18 | `curriculum` `outdated` |
-| 💬 Waiting on maintainers | [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode | 3 | 2026-12-15 | 2026-12-26 | `accessibility` `bug` |
+| 🔧 Fix in progress | [#350](https://github.com/nomadicmehul/CloudCaptain/issues/350) [Bug]: Links, buttons and labels have too little contrast, mostly in light mode | 3 | 2026-12-15 | 2026-12-26 | `accessibility` `bug` |
 | 🗨️ Awaiting you | [#346](https://github.com/nomadicmehul/CloudCaptain/issues/346) [Outdated]: Four kubectl commands in the Kubernetes docs do not work | 4 | 2026-12-15 | 2026-12-26 | `content` `good first issue` `outdated` |
 | ✅ Resolved | [#358](https://github.com/nomadicmehul/CloudCaptain/issues/358) [Bug]: Deploy and Crew Welcome workflows also run, and fail, on forks | 1 | 2026-12-16 | 2026-12-21 | — |
 | ✅ Resolved | [#353](https://github.com/nomadicmehul/CloudCaptain/issues/353) [Outdated]: Kubernetes 1.37 lets the HPA scale to zero by default | 2 | 2026-12-15 | 2026-12-21 | `curriculum` `good first issue` `outdated` |
