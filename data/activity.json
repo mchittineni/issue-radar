@@ -1,5 +1,27 @@
 [
   {
+    "at": "2026-12-31T10:25:13Z",
+    "key": "awelist/awesome-cicd#50",
+    "repo": "awelist/awesome-cicd",
+    "number": 50,
+    "title": "Awesome List Lint fails on `main` (66 errors): README uses an en dash, the linter accepts only an em dash or a hyphen",
+    "url": "https://github.com/awelist/awesome-cicd/issues/50",
+    "kind": "closed",
+    "emoji": "✅",
+    "detail": "Closed as completed"
+  },
+  {
+    "at": "2026-12-31T10:25:13Z",
+    "key": "awelist/awesome-cicd#50",
+    "repo": "awelist/awesome-cicd",
+    "number": 50,
+    "title": "Awesome List Lint fails on `main` (66 errors): README uses an en dash, the linter accepts only an em dash or a hyphen",
+    "url": "https://github.com/awelist/awesome-cicd/issues/50",
+    "kind": "assigned",
+    "emoji": "👤",
+    "detail": "Assigned to brandonhimpfen"
+  },
+  {
     "at": "2026-12-30T10:27:04Z",
     "key": "nomadicmehul/CloudCaptain#350",
     "repo": "nomadicmehul/CloudCaptain",

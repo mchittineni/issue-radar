@@ -3,11 +3,11 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-30T10:27:04Z",
+  "changed_at": "2026-12-31T10:25:13Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
-      "stars": 107,
+      "stars": 108,
       "archived": false,
       "language": null
     },
@@ -37,7 +37,7 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2646,
+      "stars": 2648,
       "archived": false,
       "language": "Python"
     },
@@ -49,7 +49,7 @@
     },
     "aws-samples/aws-cdk-examples": {
       "url": "https://github.com/aws-samples/aws-cdk-examples",
-      "stars": 5670,
+      "stars": 5671,
       "archived": false,
       "language": "TypeScript"
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43938,
+      "stars": 43948,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3291,
+      "stars": 3294,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50679,
+      "stars": 50700,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21166,
+      "stars": 21164,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374794,
+      "stars": 374843,
       "archived": false,
       "language": "TypeScript"
     },
@@ -247,14 +247,16 @@
       "number": 50,
       "title": "Awesome List Lint fails on `main` (66 errors): README uses an en dash, the linter accepts only an em dash or a hyphen",
       "url": "https://github.com/awelist/awesome-cicd/issues/50",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-18T10:40:30Z",
-      "updated_at": "2026-12-18T10:40:30Z",
-      "closed_at": null,
+      "updated_at": "2026-12-31T02:15:52Z",
+      "closed_at": "2026-12-31T02:15:52Z",
       "locked": false,
       "labels": [],
-      "assignees": [],
+      "assignees": [
+        "brandonhimpfen"
+      ],
       "reactions": 0,
       "comments": 0,
       "last_comment": null,
