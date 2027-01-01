@@ -3,7 +3,7 @@
   "user": "mchittineni",
   "query": "author:mchittineni is:issue is:public -user:mchittineni",
   "tracking_since": "2026-12-18T10:57:20Z",
-  "changed_at": "2026-12-31T10:25:13Z",
+  "changed_at": "2027-01-01T10:50:07Z",
   "repositories": {
     "anugurthi/devops_roadmap": {
       "url": "https://github.com/anugurthi/devops_roadmap",
@@ -37,7 +37,7 @@
     },
     "aws-cloudformation/cfn-lint": {
       "url": "https://github.com/aws-cloudformation/cfn-lint",
-      "stars": 2648,
+      "stars": 2651,
       "archived": false,
       "language": "Python"
     },
@@ -49,19 +49,19 @@
     },
     "aws-samples/aws-cdk-examples": {
       "url": "https://github.com/aws-samples/aws-cdk-examples",
-      "stars": 5671,
+      "stars": 5672,
       "archived": false,
       "language": "TypeScript"
     },
     "aws-samples/aws-incident-response-playbooks": {
       "url": "https://github.com/aws-samples/aws-incident-response-playbooks",
-      "stars": 1143,
+      "stars": 1146,
       "archived": false,
       "language": null
     },
     "aws-samples/aws-security-reference-architecture-examples": {
       "url": "https://github.com/aws-samples/aws-security-reference-architecture-examples",
-      "stars": 1178,
+      "stars": 1179,
       "archived": false,
       "language": "Python"
     },
@@ -91,7 +91,7 @@
     },
     "curl/curl": {
       "url": "https://github.com/curl/curl",
-      "stars": 43948,
+      "stars": 43955,
       "archived": false,
       "language": "C"
     },
@@ -103,7 +103,7 @@
     },
     "drknzz/GitHub-Achievements": {
       "url": "https://github.com/drknzz/GitHub-Achievements",
-      "stars": 3294,
+      "stars": 3297,
       "archived": false,
       "language": "Markdown"
     },
@@ -133,7 +133,7 @@
     },
     "hashicorp/terraform": {
       "url": "https://github.com/hashicorp/terraform",
-      "stars": 50700,
+      "stars": 50720,
       "archived": false,
       "language": "Go"
     },
@@ -163,13 +163,13 @@
     },
     "milanm/DevOps-Roadmap": {
       "url": "https://github.com/milanm/DevOps-Roadmap",
-      "stars": 21164,
+      "stars": 21169,
       "archived": false,
       "language": null
     },
     "nilbuild/developer-roadmap": {
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374843,
+      "stars": 374879,
       "archived": false,
       "language": "TypeScript"
     },
@@ -311,7 +311,15 @@
       "comments": 0,
       "last_comment": null,
       "first_response": null,
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "repo": "awelist/awesome-cicd",
+          "number": 64,
+          "url": "https://github.com/awelist/awesome-cicd/pull/64",
+          "state": "OPEN",
+          "title": "Remove link sequestrado e corrige links do GitLab"
+        }
+      ]
     },
     {
       "key": "awelist/awesome-cicd#53",

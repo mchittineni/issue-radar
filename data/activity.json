@@ -1,5 +1,16 @@
 [
   {
+    "at": "2027-01-01T10:50:07Z",
+    "key": "awelist/awesome-cicd#52",
+    "repo": "awelist/awesome-cicd",
+    "number": 52,
+    "title": "Dead and hijacked links (Learning Resources, Related Awesome Lists, header badge)",
+    "url": "https://github.com/awelist/awesome-cicd/issues/52",
+    "kind": "pr_linked",
+    "emoji": "🔧",
+    "detail": "Linked to pull request awelist/awesome-cicd#64"
+  },
+  {
     "at": "2026-12-31T10:25:13Z",
     "key": "awelist/awesome-cicd#50",
     "repo": "awelist/awesome-cicd",
