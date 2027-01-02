@@ -54,7 +54,7 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | 1,400 | 6 | 4 | 2 | 0 | 3/6 | 2026-12-26 |
 | [cdklabs/cdk-nag](https://github.com/cdklabs/cdk-nag) | 1,059 | 4 | 4 | 0 | 0 | 4/4 | 2026-12-26 |
 | [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) | 1,662 | 4 | 4 | 0 | 0 | 1/4 | 2026-12-18 |
-| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 322 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-26 |
+| [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) | 324 | 17 | 3 | 14 | 0 | 17/17 | 2026-12-26 |
 | [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples) | 5,672 | 7 | 3 | 4 | 0 | 4/7 | 2026-12-18 |
 | [anugurthi/devops_roadmap](https://github.com/anugurthi/devops_roadmap) | 108 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
 | [frimik/awesome-devops](https://github.com/frimik/awesome-devops) | 13 | 3 | 3 | 0 | 0 | 0/3 | 2026-12-18 |
@@ -63,17 +63,17 @@ Replies, closes, labels and linked fixes, picked up on a schedule by GitHub Acti
 | [aws-actions/vulnerability-scan-github-action-for-amazon-inspector](https://github.com/aws-actions/vulnerability-scan-github-action-for-amazon-inspector) | 63 | 4 | 2 | 2 | 0 | 2/4 | 2026-12-18 |
 | [hashicorp/policy-library-aws-networking-terraform](https://github.com/hashicorp/policy-library-aws-networking-terraform) | 13 | 2 | 2 | 0 | 0 | 0/2 | 2026-10-15 |
 | [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets) | 195 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-10 |
-| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,297 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
+| [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) | 3,300 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-09 |
 | [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) | 101 | 1 | 1 | 0 | 0 | 0/1 | 2026-09-04 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,720 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
-| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,651 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,744 | 1 | 1 | 0 | 0 | 1/1 | 2026-09-04 |
+| [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | 2,652 | 10 | 0 | 10 | 0 | 10/10 | 2026-12-18 |
 | [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) | 255 | 3 | 0 | 3 | 0 | 3/3 | 2026-10-26 |
 | [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner) 🗄️ | 124 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-22 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,879 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
-| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,169 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,932 | 2 | 0 | 2 | 0 | 2/2 | 2026-12-18 |
+| [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | 21,171 | 1 | 0 | 1 | 0 | 1/1 | 2026-12-18 |
 | [cypress-io/github-action](https://github.com/cypress-io/github-action) | 1,468 | 1 | 0 | 1 | 0 | 1/1 | 2024-11-15 |
 | [aws-solutions-library-samples/cloud-intelligence-dashboards-framework](https://github.com/aws-solutions-library-samples/cloud-intelligence-dashboards-framework) | 546 | 1 | 0 | 1 | 0 | 1/1 | 2024-04-29 |
-| [curl/curl](https://github.com/curl/curl) | 43,955 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
+| [curl/curl](https://github.com/curl/curl) | 43,954 | 1 | 0 | 1 | 0 | 1/1 | 2023-07-19 |
 
 ## 📂 Every issue
 
